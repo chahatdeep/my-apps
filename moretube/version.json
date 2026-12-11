@@ -1,6 +1,6 @@
 {
-  "versionCode": 53,
-  "versionName": "7.7",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v7.7/MoreTube.apk",
-  "notes": "- Twitch no longer asks \"Open in App / Keep using web\"\n- Twitch's MoreTube look now loads every time (it sometimes failed to start)\n- While a Twitch ad is hidden you see the stream's latest still instead of a dark blur"
+  "versionCode": 54,
+  "versionName": "7.8",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v7.8/MoreTube.apk",
+  "notes": "- Twitch: the opening ad is usually over before you press play. MoreTube opens the streams you can see on the page in advance\n- Subscribed channels and Turbo are left as they are"
 }
