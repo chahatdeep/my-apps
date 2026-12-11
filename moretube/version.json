@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "7.1",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v7.1/MoreTube.apk",
-  "notes": "- Quicker, springier motion everywhere: taps answer at once, pages and cards arrive faster, tabs and Twitch slide in\n- Frosted look, Twitch tab and Play on your TV from 7.0"
+  "versionCode": 48,
+  "versionName": "7.2",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v7.2/MoreTube.apk",
+  "notes": "- The app icon is now the same everywhere (recent apps and App info showed an old one)\n- Quicker, springier motion from 7.1"
 }
