@@ -1,6 +1,6 @@
 {
-  "versionCode": 49,
-  "versionName": "7.3",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v7.3/MoreTube.apk",
-  "notes": "- Twitch now looks like the rest of MoreTube: one bottom bar, with Twitch's Browse and Profile at the top right, true black, a frosted header\n- The bottom tabs on Shorts and Twitch are the same floating bar as everywhere else"
+  "versionCode": 50,
+  "versionName": "7.4",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v7.4/MoreTube.apk",
+  "notes": "- Twitch ads that slipped past the cover are now caught: MoreTube also reads the player's own ad label\n- Twitch looks like the rest of MoreTube: one bottom bar, Browse and Profile at the top right, true black\n- No more empty strip at the top of Twitch pages"
 }
