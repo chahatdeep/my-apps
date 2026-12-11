@@ -1,6 +1,6 @@
 {
-  "versionCode": 48,
-  "versionName": "7.2",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v7.2/MoreTube.apk",
-  "notes": "- The app icon is now the same everywhere (recent apps and App info showed an old one)\n- Quicker, springier motion from 7.1"
+  "versionCode": 49,
+  "versionName": "7.3",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v7.3/MoreTube.apk",
+  "notes": "- Twitch now looks like the rest of MoreTube: one bottom bar, with Twitch's Browse and Profile at the top right, true black, a frosted header\n- The bottom tabs on Shorts and Twitch are the same floating bar as everywhere else"
 }
