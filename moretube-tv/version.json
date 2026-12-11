@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v2.5/MoreTubeTV.apk",
-  "notes": "Security update: the page can no longer be sent to other sites, relays are checked by name, sponsor lookups no longer reveal what you watch, and the sign-in is kept out of backups."
+  "versionCode": 19,
+  "versionName": "3.2",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v3.2/MoreTubeTV.apk",
+  "notes": "- A glass sidebar: icons on the left, press Left or Back to open it\n- Easier to read: stronger contrast behind titles, lighter small print\n- The TV's screensaver can start again when nothing is playing\n- Leaving MoreTube stops the video\n- Twitch tab, casting from your phone, and a seek bar that Down goes straight to"
 }
