@@ -1,6 +1,6 @@
 {
-  "versionCode": 51,
-  "versionName": "7.5",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v7.5/MoreTube.apk",
-  "notes": "- Opening Shorts no longer shows two rows of tabs for a moment"
+  "versionCode": 52,
+  "versionName": "7.6",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v7.6/MoreTube.apk",
+  "notes": "- Bottom tabs are smaller and their icons sit in the middle of the bar\n- Opening Shorts no longer shows two rows of tabs for a moment"
 }
