@@ -1,6 +1,6 @@
 {
-  "versionCode": 46,
-  "versionName": "7.0",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v7.0/MoreTube.apk",
-  "notes": "- New look: floating frosted tabs, frosted sheets, true black\n- Twitch has its own tab. Ads in a stream are hidden and muted, with the time left, and you can sign in on its page\n- Play on your TV: with MoreTube open on the TV (version 3.1 or newer), tap the cast icon at the top. Videos and Twitch streams play there and the phone is the remote"
+  "versionCode": 47,
+  "versionName": "7.1",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v7.1/MoreTube.apk",
+  "notes": "- Quicker, springier motion everywhere: taps answer at once, pages and cards arrive faster, tabs and Twitch slide in\n- Frosted look, Twitch tab and Play on your TV from 7.0"
 }
