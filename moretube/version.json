@@ -1,6 +1,6 @@
 {
-  "versionCode": 52,
-  "versionName": "7.6",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v7.6/MoreTube.apk",
-  "notes": "- Bottom tabs are smaller and their icons sit in the middle of the bar\n- Opening Shorts no longer shows two rows of tabs for a moment"
+  "versionCode": 53,
+  "versionName": "7.7",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v7.7/MoreTube.apk",
+  "notes": "- Twitch no longer asks \"Open in App / Keep using web\"\n- Twitch's MoreTube look now loads every time (it sometimes failed to start)\n- While a Twitch ad is hidden you see the stream's latest still instead of a dark blur"
 }
