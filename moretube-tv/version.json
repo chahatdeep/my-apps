@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "3.2",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v3.2/MoreTubeTV.apk",
-  "notes": "- A glass sidebar: icons on the left, press Left or Back to open it\n- Easier to read: stronger contrast behind titles, lighter small print\n- The TV's screensaver can start again when nothing is playing\n- Leaving MoreTube stops the video\n- Twitch tab, casting from your phone, and a seek bar that Down goes straight to"
+  "versionCode": 20,
+  "versionName": "3.3",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v3.3/MoreTubeTV.apk",
+  "notes": "- Twitch: while a stream plays, Right hides the chat and Left brings it back. It stays how you left it\n- Twitch ads that slipped past the cover are now caught: MoreTube also reads the player's own ad label\n- A glass sidebar: icons on the left, press Left or Back to open it"
 }
