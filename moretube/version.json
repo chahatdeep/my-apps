@@ -1,6 +1,6 @@
 {
-  "versionCode": 45,
-  "versionName": "6.3",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v6.3/MoreTube.apk",
-  "notes": "- Full screen: the video's settings button works again (quality, speed, captions open on top of the video)\n- Back closes that menu first and keeps you in full screen\n- The mini player's resize handle is now a clean corner bracket"
+  "versionCode": 46,
+  "versionName": "7.0",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v7.0/MoreTube.apk",
+  "notes": "- New look: floating frosted tabs, frosted sheets, true black\n- Twitch has its own tab. Ads in a stream are hidden and muted, with the time left, and you can sign in on its page\n- Play on your TV: with MoreTube open on the TV (version 3.1 or newer), tap the cast icon at the top. Videos and Twitch streams play there and the phone is the remote"
 }
