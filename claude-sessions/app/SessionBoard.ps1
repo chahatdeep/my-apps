@@ -5,7 +5,7 @@
 # (%USERPROFILE%\.claude\mods\session-board), loaded in every Claude session.
 # Run with: powershell.exe -STA -NoProfile -WindowStyle Hidden -File SessionBoard.ps1
 
-param([string]$Snapshot = '', [switch]$SnapshotMinimized, [string]$SnapshotTheme = '', [double]$SnapshotZoom = 0)  # render the card to this PNG and exit (for checking the look)
+param([string]$Snapshot = '', [switch]$SnapshotMinimized, [string]$SnapshotTheme = '', [double]$SnapshotZoom = 0, [switch]$SnapshotWeek)  # render the card to this PNG and exit (for checking the look)
 
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName PresentationFramework, PresentationCore, WindowsBase
@@ -155,7 +155,9 @@ function Until([long]$atMs, [long]$nowMs) {
           </StackPanel>
           </StackPanel>
         </Border>
-        <StackPanel x:Name="Body" Margin="10,0,10,7"/>
+        <ScrollViewer x:Name="BodyScroll" VerticalScrollBarVisibility="Hidden" HorizontalScrollBarVisibility="Disabled" Focusable="False">
+          <StackPanel x:Name="Body" Margin="10,0,10,7"/>
+        </ScrollViewer>
       </StackPanel>
     </Border>
   </Grid>
@@ -177,6 +179,7 @@ $closeBtn = $window.FindName('CloseBtn')
 $zoomOutBtn = $window.FindName('ZoomOutBtn')
 $zoomInBtn = $window.FindName('ZoomInBtn')
 $root = $window.FindName('Root')
+$bodyScroll = $window.FindName('BodyScroll')
 
 # Round, flat header buttons, styled from the current palette.
 function Set-HeaderButtonStyle {
@@ -262,7 +265,7 @@ $script:hidden = @{}   # session id -> last activity (ms) when removed from Rece
 
 function Save-WindowState {
   if ($Snapshot) { return }  # a snapshot run leaves the real window's state alone
-  @{ collapsed = $script:collapsed; closedGroups = @($script:closedGroups.Keys); hidden = $script:hidden; zoom = $script:zoom } | ConvertTo-Json | Set-Content -LiteralPath $StateFile -Encoding UTF8
+  @{ collapsed = $script:collapsed; closedGroups = @($script:closedGroups.Keys); hidden = $script:hidden; zoom = $script:zoom; showWeek = $script:showWeek } | ConvertTo-Json | Set-Content -LiteralPath $StateFile -Encoding UTF8
 }
 
 function New-Text([string]$text, [string]$color, [double]$size = 13, [string]$weight = 'Normal') {
@@ -474,8 +477,12 @@ function Render {
     $x = $byId[$id]
     if (-not $x -or [double]$x.lastActivityAt -gt $script:hidden[$id]) { $script:hidden.Remove($id) }
   }
-  $recent = @($all | Where-Object { -not $_.isRunning -and -not $script:hidden.ContainsKey([string]$_.id) -and ($nowMs - [double]$_.lastActivityAt) -lt 86400000 } |
-      Sort-Object { - [double]$_.lastActivityAt } | Select-Object -First 12)
+  $dayMs = 86400000
+  $notHidden = @($all | Where-Object { -not $_.isRunning -and -not $script:hidden.ContainsKey([string]$_.id) })
+  $weekCount = @($notHidden | Where-Object { ($nowMs - [double]$_.lastActivityAt) -lt 7 * $dayMs }).Count
+  $span = $(if ($script:showWeek) { 7 * $dayMs } else { $dayMs })
+  $recent = @($notHidden | Where-Object { ($nowMs - [double]$_.lastActivityAt) -lt $span } |
+      Sort-Object { - [double]$_.lastActivityAt } | Select-Object -First $(if ($script:showWeek) { 40 } else { 12 }))
   $reminders = @($data.reminders | Where-Object { $_ } | Sort-Object { [double]$_.nextRunAt })
 
   if ($script:collapsed) {
@@ -517,7 +524,7 @@ function Render {
   # Recently active: nested by sidebar group, then by parent session.
   [void]$body.Children.Add((New-SectionTitle 'Recent' $C.Done $recent.Count 'section:recent'))
   $showRecent = -not $script:closedGroups.ContainsKey('section:recent')
-  if ($showRecent -and $recent.Count -eq 0) { [void]$body.Children.Add((New-Empty 'No sessions in the last day.')) }
+  if ($showRecent -and $recent.Count -eq 0) { [void]$body.Children.Add((New-Empty $(if ($script:showWeek) { 'No sessions in the past week.' } else { 'No sessions in the last day.' }))) }
   $recentById = @{}; foreach ($s in $recent) { $recentById[[string]$s.id] = $s }
   # A child session is drawn under its top-most ancestor that is also in Recent.
   # Families are ordered by their newest member, so a parent moves up when one of
@@ -542,6 +549,18 @@ function Render {
     foreach ($k in @($f.kids | Sort-Object { - [double]$_.lastActivityAt })) {
       [void]$body.Children.Add((New-ChildRow $k $nowMs 0))
     }
+  }
+  # Switch between the last day and the past 7 days, newest first either way.
+  $more = $weekCount - $recent.Count
+  if ($showRecent -and ($script:showWeek -or $more -gt 0)) {
+    $label = $(if ($script:showWeek) { "Show last day only" } else { "Show past week ($more more)" })
+    $lk = New-Text "$label  $(if ($script:showWeek) { [char]0x25B4 } else { [char]0x25BE })" $C.Purple 11
+    $lk.Cursor = 'Hand'; $lk.Margin = Thk 14 3 0 1; $lk.HorizontalAlignment = 'Left'; $lk.Background = Brush '#00000000'
+    $lk.ToolTip = $(if ($script:showWeek) { 'Back to sessions from the last 24 hours' } else { 'Sessions used in the last 7 days, most recent first' })
+    $lk.Add_MouseEnter({ $this.TextDecorations = [System.Windows.TextDecorations]::Underline })
+    $lk.Add_MouseLeave({ $this.TextDecorations = $null })
+    $lk.Add_MouseLeftButtonUp({ $script:showWeek = -not $script:showWeek; Save-WindowState; Render })
+    [void]$body.Children.Add($lk)
   }
 
   # Footer: freshness on the left, a round refresh button on the right.
@@ -622,6 +641,7 @@ function Set-Collapsed([bool]$value) {
 $saved = $null
 if (Test-Path -LiteralPath $StateFile) { try { $saved = Get-Content -LiteralPath $StateFile -Raw | ConvertFrom-Json } catch { } }
 if ($saved -and $saved.closedGroups) { foreach ($g in @($saved.closedGroups)) { $script:closedGroups[[string]$g] = $true } }
+$script:showWeek = $(if ($Snapshot) { [bool]$SnapshotWeek } else { [bool]($saved -and $saved.showWeek) })
 if ($saved -and $saved.hidden) { foreach ($pr in $saved.hidden.PSObject.Properties) { $script:hidden[$pr.Name] = [double]$pr.Value } }
 
 # Pin the card to the Claude desktop window: its top-right corner, owned by it
@@ -662,6 +682,10 @@ function Update-Position {
   $top = ($r.Top + $TopOffset) * $k - 14
   if ([math]::Abs($window.Left - $left) -gt 0.5) { $window.Left = $left }
   if ([math]::Abs($window.Top - $top) -gt 0.5) { $window.Top = $top }
+  # Room below the header down to Claude's bottom edge, in the card's own (unscaled) units.
+  $room = (($r.Bottom - $r.Top - $TopOffset - 16) * $k / $script:zoom) - $header.ActualHeight - 28
+  $cap = [math]::Max(120, [math]::Floor($room))
+  if ([math]::Abs($bodyScroll.MaxHeight - $cap) -gt 1) { $bodyScroll.MaxHeight = $cap }
   if ($window.Visibility -ne 'Visible') { $window.Visibility = 'Visible' }
 }
 
