@@ -1,6 +1,6 @@
 {
-  "versionCode": 69,
-  "versionName": "9.6",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v9.6/MoreTube.apk",
-  "notes": "- Continue watching at the top of YouTube Home: followed Twitch channels that are live, then YouTube videos and Plex movies and episodes you're partway through. Hold a YouTube one to remove it\n- One design system across the app: the same page edge, headings, spacing and corners on YouTube, Plex and Twitch\n- Plex and Twitch menus use MoreTube's sheet: a handle, a heading, a check on the chosen option, pull down to close\n- Plex and Twitch headers and tabs now match"
+  "versionCode": 70,
+  "versionName": "9.7",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v9.7/MoreTube.apk",
+  "notes": "- Design pass: one type scale, one set of colors and one 16dp page edge across YouTube, Plex and Twitch\n- YouTube's filter chips are all the same pill shape, evenly spaced\n- Small video windows sit below the page header instead of over it\n- Bigger tap areas for the Plex dots menu and the small window's close button\n- Tab labels fit with large system text\n- Fixed: the feed layout and Continue watching could go missing after a reload"
 }
