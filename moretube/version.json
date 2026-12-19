@@ -1,6 +1,6 @@
 {
-  "versionCode": 70,
-  "versionName": "9.7",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v9.7/MoreTube.apk",
-  "notes": "- Design pass: one type scale, one set of colors and one 16dp page edge across YouTube, Plex and Twitch\n- YouTube's filter chips are all the same pill shape, evenly spaced\n- Small video windows sit below the page header instead of over it\n- Bigger tap areas for the Plex dots menu and the small window's close button\n- Tab labels fit with large system text\n- Fixed: the feed layout and Continue watching could go missing after a reload"
+  "versionCode": 71,
+  "versionName": "9.8",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v9.8/MoreTube.apk",
+  "notes": "- Offline and can't-connect screens look the same on YouTube, Plex and Twitch: what happened, what to do, and clear buttons\n- Twitch chat text at a size that fits more of the conversation\n- The offline screen says MoreTube, not Tube"
 }
