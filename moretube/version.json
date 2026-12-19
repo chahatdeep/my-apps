@@ -1,6 +1,6 @@
 {
-  "versionCode": 58,
-  "versionName": "8.3",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v8.3/MoreTube.apk",
-  "notes": "- Twitch Following works again: it now asks Twitch the way Twitch's own site does\n- The Follow button uses the same route, so following and unfollowing from MoreTube should stick"
+  "versionCode": 59,
+  "versionName": "8.4",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v8.4/MoreTube.apk",
+  "notes": "- Fixed two tab bars on YouTube pages after a page reload\n- Your YouTube picture shows on the You tab\n- Twitch Following and Follow use the same requests as Twitch's site"
 }
