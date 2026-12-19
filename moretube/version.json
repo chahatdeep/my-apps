@@ -1,6 +1,6 @@
 {
-  "versionCode": 63,
-  "versionName": "9.0",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v9.0/MoreTube.apk",
-  "notes": "- Plex: your own movies and shows in their own tab, where Curious was. Link your account with a code, no password\n- Continue watching, recently added, every library, search, and seasons and episodes for shows\n- A real player: resume points sync with Plex, Skip intro, next episode, audio and subtitle tracks, scrub previews\n- Auto quality plays the file as it is on your home Wi-Fi and has your server convert it on mobile data\n- Same gestures as YouTube and Twitch: drag it into a corner window, swipe up for full screen, picture-in-picture, lock screen controls\n- Curious is still here: hold the Shorts tab"
+  "versionCode": 64,
+  "versionName": "9.1",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v9.1/MoreTube.apk",
+  "notes": "- Plex: tabs across the top for Home, every library and Downloads. Swipe sideways to move between them\n- Every movie and episode has a menu: play, from the start, download, mark watched, go to the show\n- Downloads: pick the quality (original, or 720p or 480p converted by your server), see the size first, a whole season at once. Wi-Fi only unless you allow mobile data\n- Watch downloads with no connection, with your place remembered\n- The sleep timer now stops Twitch and Plex too, fading the sound out, and can stop at the end of an episode. It's in their players' settings\n- Fixed episode titles going missing on partly watched episodes"
 }
