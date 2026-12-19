@@ -1,6 +1,6 @@
 {
-  "versionCode": 60,
-  "versionName": "8.5",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v8.5/MoreTube.apk",
-  "notes": "- Suggestions under a video show when each was uploaded\n- Shorts have a quality button at the top: Auto, 1080p, 720p or 480p, remembered for every Short\n- Flatter, easier to read glass on the tab bar, menus and player buttons"
+  "versionCode": 61,
+  "versionName": "8.6",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v8.6/MoreTube.apk",
+  "notes": "- The phone's brightness slider works again everywhere: a brightness slide in full screen now only lasts while that video is full screen\n- Suggestions show upload dates, Shorts have a quality button, flatter glass (from 8.5)"
 }
