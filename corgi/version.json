@@ -1,9 +1,9 @@
 {
   "android": {
-    "versionCode": 2,
-    "versionName": "1.1.0",
-    "apk": "https://github.com/chahatdeep/my-apps/releases/download/corgi-android-v1.1.0/CorgiBrowser.apk",
-    "notes": "- In-app updates: Corgi checks for a new version when it opens, and Settings > Updates installs it\n- Swiping a tab card away in the tab grid is smooth and reliable now"
+    "versionCode": 3,
+    "versionName": "1.2.0",
+    "apk": "https://github.com/chahatdeep/my-apps/releases/download/corgi-android-v1.2.0/CorgiBrowser.apk",
+    "notes": "- The menu opens to 40% of the screen. Drag it up, or tap More, to see the rest\n- Sheets follow your finger and settle with a smooth spring"
   },
   "windows": {
     "version": "1.1.0",
