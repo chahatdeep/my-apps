@@ -4,5 +4,11 @@
     "versionName": "1.1.0",
     "apk": "https://github.com/chahatdeep/my-apps/releases/download/corgi-android-v1.1.0/CorgiBrowser.apk",
     "notes": "- In-app updates: Corgi checks for a new version when it opens, and Settings > Updates installs it\n- Swiping a tab card away in the tab grid is smooth and reliable now"
+  },
+  "windows": {
+    "version": "1.1.0",
+    "zip": "https://github.com/chahatdeep/my-apps/releases/download/corgi-windows-v1.1.0/CorgiBrowser-windows.zip",
+    "sha256": "e46af9de0f2c9dbbe9d8a33b60580abccd4d304f088dafc9d29f075e027fd25a",
+    "notes": "- In-app updates: Corgi checks for a new version when it opens, and Settings > About and updates installs it\n- Ctrl+W keeps the keyboard in the next tab, so you can close tabs one after another"
   }
 }
