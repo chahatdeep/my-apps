@@ -1,6 +1,6 @@
 {
-  "versionCode": 61,
-  "versionName": "8.6",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v8.6/MoreTube.apk",
-  "notes": "- The phone's brightness slider works again everywhere: a brightness slide in full screen now only lasts while that video is full screen\n- Suggestions show upload dates, Shorts have a quality button, flatter glass (from 8.5)"
+  "versionCode": 62,
+  "versionName": "8.7",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v8.7/MoreTube.apk",
+  "notes": "- YouTube's quality menu shows Auto at the top (it was last, out of sight in full screen)"
 }
