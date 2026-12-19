@@ -7,6 +7,7 @@ Release builds of my apps, with the version files they check for updates.
 | MoreTube (Android phone) | `com.praiselab.tube` | [`moretube/version.json`](moretube/version.json) | [Releases](../../releases?q=moretube-v) |
 | MoreTube TV (Android / Google TV) | `com.praiselab.tubetv` | [`moretube-tv/version.json`](moretube-tv/version.json) | [Releases](../../releases?q=moretube-tv) |
 | Claude Sessions (Windows, Claude desktop app) | `session-board` (Claude mod) | [`plugin.json`](claude-sessions/mod/session-board/.claude-plugin/plugin.json) | [Install](claude-sessions/) |
+| Corgi Browser (Android and Windows) | `app.corgi.browser` | [`corgi/version.json`](corgi/version.json) | [Releases](../../releases?q=corgi-) |
 | Horizon (Android phone home screen) | `com.praiselab.horizon` | source: [chahatdeep/horizon-launcher](https://github.com/chahatdeep/horizon-launcher) | [Releases](../../releases?q=horizon) |
 | Lumi (Windows lithophane and 3D model maker)<br><a href="https://chahatdeep.github.io/Lumi/"><img src="lumi/screenshots/main.jpg" alt="Lumi turning a photo into a framed lithophane" width="220"></a> | own repo | [chahatdeep/Lumi](https://github.com/chahatdeep/Lumi) | [Website](https://chahatdeep.github.io/Lumi/) |
 
