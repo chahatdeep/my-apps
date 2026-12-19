@@ -1,6 +1,6 @@
 {
-  "versionCode": 72,
-  "versionName": "9.9",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v9.9/MoreTube.apk",
-  "notes": "- Plex and Twitch players share the same button sizes, shading and press feel\n- Empty screens (no results, no downloads, no one live) say what happened and what to do, like the offline screen\n- Labels for screen readers on the remaining icons"
+  "versionCode": 73,
+  "versionName": "10.0",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.0/MoreTube.apk",
+  "notes": "- Watch Together with Plex: in a room, play, pause, skip or open a Plex movie or episode and everyone follows. Each person needs their own Plex account with access to the same server\n- A room can move between YouTube and Plex: whatever someone opens, the room opens too\n- Continue watching no longer shows Twitch"
 }
