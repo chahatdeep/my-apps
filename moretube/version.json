@@ -1,6 +1,6 @@
 {
-  "versionCode": 73,
-  "versionName": "10.0",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.0/MoreTube.apk",
-  "notes": "- Watch Together with Plex: in a room, play, pause, skip or open a Plex movie or episode and everyone follows. Each person needs their own Plex account with access to the same server\n- A room can move between YouTube and Plex: whatever someone opens, the room opens too\n- Continue watching no longer shows Twitch"
+  "versionCode": 74,
+  "versionName": "10.1",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.1/MoreTube.apk",
+  "notes": "- Plex and Twitch small windows have the same resize grip as YouTube's: drag the corner with one finger to make the video bigger or smaller"
 }
