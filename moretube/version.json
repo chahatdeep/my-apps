@@ -1,6 +1,6 @@
 {
-  "versionCode": 64,
-  "versionName": "9.1",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v9.1/MoreTube.apk",
-  "notes": "- Plex: tabs across the top for Home, every library and Downloads. Swipe sideways to move between them\n- Every movie and episode has a menu: play, from the start, download, mark watched, go to the show\n- Downloads: pick the quality (original, or 720p or 480p converted by your server), see the size first, a whole season at once. Wi-Fi only unless you allow mobile data\n- Watch downloads with no connection, with your place remembered\n- The sleep timer now stops Twitch and Plex too, fading the sound out, and can stop at the end of an episode. It's in their players' settings\n- Fixed episode titles going missing on partly watched episodes"
+  "versionCode": 65,
+  "versionName": "9.2",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v9.2/MoreTube.apk",
+  "notes": "- YouTube downloads: Download under any video (or in the MoreTube menu). Pick 1080p, 720p, 480p or 360p with the size shown. Wi-Fi only unless you allow mobile data\n- Downloads play offline in the same player as Plex, with your place remembered. Find them in Plex, Downloads, or from the You're offline screen\n- Tapping Shorts no longer closes the video you were watching. It waits, with a Back to pill, and comes back playing when you leave Shorts\n- Plex player: a show lists its seasons and episodes under the video. Movies show genres, cast and More like this\n- Plex Home: recently added in Movies and TV Shows first, then recently released, then your other libraries\n- Taller bottom tabs and a slimmer Plex top bar"
 }
