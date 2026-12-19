@@ -1,6 +1,6 @@
 {
-  "versionCode": 55,
-  "versionName": "8.0",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v8.0/MoreTube.apk",
-  "notes": "- Twitch is now part of MoreTube itself, not a web page: Following, Browse, categories and search\n- A real stream player: shrinks into a corner window while you browse Twitch or YouTube, floats over other apps, keeps playing with the screen off\n- Turn the phone or tap full screen to watch sideways, with chat beside the video if you want it\n- Chat with badges and emotes. Sign in to chat and to see who you follow\n- Ads in a stream stay hidden and muted"
+  "versionCode": 56,
+  "versionName": "8.1",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v8.1/MoreTube.apk",
+  "notes": "- Twitch: if your sign-in has run out, MoreTube asks you to sign in again instead of failing\n- Twitch: if the Following list can't load, the reason shows above popular channels"
 }
