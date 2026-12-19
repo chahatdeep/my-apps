@@ -1,6 +1,6 @@
 {
-  "versionCode": 62,
-  "versionName": "8.7",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v8.7/MoreTube.apk",
-  "notes": "- YouTube's quality menu shows Auto at the top (it was last, out of sight in full screen)"
+  "versionCode": 63,
+  "versionName": "9.0",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v9.0/MoreTube.apk",
+  "notes": "- Plex: your own movies and shows in their own tab, where Curious was. Link your account with a code, no password\n- Continue watching, recently added, every library, search, and seasons and episodes for shows\n- A real player: resume points sync with Plex, Skip intro, next episode, audio and subtitle tracks, scrub previews\n- Auto quality plays the file as it is on your home Wi-Fi and has your server convert it on mobile data\n- Same gestures as YouTube and Twitch: drag it into a corner window, swipe up for full screen, picture-in-picture, lock screen controls\n- Curious is still here: hold the Shorts tab"
 }
