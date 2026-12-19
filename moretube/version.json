@@ -1,6 +1,6 @@
 {
-  "versionCode": 59,
-  "versionName": "8.4",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v8.4/MoreTube.apk",
-  "notes": "- Fixed two tab bars on YouTube pages after a page reload\n- Your YouTube picture shows on the You tab\n- Twitch Following and Follow use the same requests as Twitch's site"
+  "versionCode": 60,
+  "versionName": "8.5",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v8.5/MoreTube.apk",
+  "notes": "- Suggestions under a video show when each was uploaded\n- Shorts have a quality button at the top: Auto, 1080p, 720p or 480p, remembered for every Short\n- Flatter, easier to read glass on the tab bar, menus and player buttons"
 }
