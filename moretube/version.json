@@ -1,6 +1,6 @@
 {
-  "versionCode": 71,
-  "versionName": "9.8",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v9.8/MoreTube.apk",
-  "notes": "- Offline and can't-connect screens look the same on YouTube, Plex and Twitch: what happened, what to do, and clear buttons\n- Twitch chat text at a size that fits more of the conversation\n- The offline screen says MoreTube, not Tube"
+  "versionCode": 72,
+  "versionName": "9.9",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v9.9/MoreTube.apk",
+  "notes": "- Plex and Twitch players share the same button sizes, shading and press feel\n- Empty screens (no results, no downloads, no one live) say what happened and what to do, like the offline screen\n- Labels for screen readers on the remaining icons"
 }
