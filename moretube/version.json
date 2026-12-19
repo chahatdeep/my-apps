@@ -1,6 +1,6 @@
 {
-  "versionCode": 56,
-  "versionName": "8.1",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v8.1/MoreTube.apk",
-  "notes": "- Twitch: if your sign-in has run out, MoreTube asks you to sign in again instead of failing\n- Twitch: if the Following list can't load, the reason shows above popular channels"
+  "versionCode": 57,
+  "versionName": "8.2",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v8.2/MoreTube.apk",
+  "notes": "- Auto video quality on YouTube and Twitch (the new default): no more stalls on mobile data. Settings has Auto, Best on Wi-Fi or Always best\n- Twitch video has the same gestures as YouTube: double-tap the sides to go back or on 10 seconds, hold for 2x until you catch up, drag down to shrink it, swipe up for full screen, slide the edges for brightness and volume, pinch to fill\n- The corner window: double-tap to pause, pinch to resize, throw it to any corner\n- Swipe sideways between Following and Browse, pull down to refresh\n- Glass tab bar on every page, with a lens that follows your finger: press and slide along the tabs\n- Following on Twitch: fixed the sign-in check Twitch asks for"
 }
