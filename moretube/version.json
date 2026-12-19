@@ -1,6 +1,6 @@
 {
-  "versionCode": 74,
-  "versionName": "10.1",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.1/MoreTube.apk",
-  "notes": "- Plex and Twitch small windows have the same resize grip as YouTube's: drag the corner with one finger to make the video bigger or smaller"
+  "versionCode": 75,
+  "versionName": "10.2",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.2/MoreTube.apk",
+  "notes": "- Swipe down to close comments, descriptions and menus on YouTube videos and Shorts. From the top of a list it closes; further down it scrolls back up first\n- The Back to pill stays out of the way while comments or a menu are open, and names the show instead of the episode"
 }
