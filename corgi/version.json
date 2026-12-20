@@ -12,9 +12,9 @@
     "notes": "Ads blocked in Incorgito windows on YouTube. History opens faster and closes with Esc, Ctrl+H or a click outside. YouTube sponsored cards hidden."
   },
   "tv": {
-    "versionCode": 4,
-    "versionName": "1.0.3",
-    "apk": "https://github.com/chahatdeep/my-apps/releases/download/corgi-tv-v1.0.3/CorgiTV.apk",
-    "notes": "Corgi block list: blocks stream-site ad scripts and overlay ads."
+    "versionCode": 5,
+    "versionName": "1.0.4",
+    "apk": "https://github.com/chahatdeep/my-apps/releases/download/corgi-tv-v1.0.4/CorgiTV.apk",
+    "notes": "Blocks fake CAPTCHA and age-gate ad boxes and pop-up windows. The VPN now says why it cannot turn on."
   }
 }
