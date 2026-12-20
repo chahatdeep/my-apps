@@ -1,6 +1,6 @@
 {
-  "versionCode": 25,
-  "versionName": "4.4",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v4.4/MoreTubeTV.apk",
-  "notes": "- YouTube's Home shows more at once: the big artwork header above the rows is gone, so more rows of videos fit on screen\n- Plex and Twitch are right under Home in the sidebar\n- If the TV isn't online yet when MoreTube opens, it keeps trying and loads by itself (no more black screen)"
+  "versionCode": 26,
+  "versionName": "4.5",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v4.5/MoreTubeTV.apk",
+  "notes": "- Phones find the TV reliably: MoreTube TV announces itself again after the Wi-Fi reconnects, the projector wakes up, or MoreTube comes back to the front"
 }
