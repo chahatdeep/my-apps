@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "5.2",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v5.2/MoreTubeTV.apk",
-  "notes": "- Smooth start: the logo bounces in at full speed, then YouTube loads behind it\n- Simpler intro without the glow rings"
+  "versionCode": 34,
+  "versionName": "5.3",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v5.3/MoreTubeTV.apk",
+  "notes": "- Smooth start: the logo bounces in at full speed, then YouTube loads behind it\n- The start logo has the same rounded corners as the rest of MoreTube"
 }
