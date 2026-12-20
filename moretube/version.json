@@ -1,6 +1,6 @@
 {
-  "versionCode": 88,
-  "versionName": "11.5",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v11.5/MoreTube.apk",
-  "notes": "- No more lasting \"Ready for invites\" notification. MoreTube shows one only while you are in a Watch Together room, with a Leave room button\n- Invites from friends now arrive while MoreTube is open\n- Comments and descriptions close with a quick flick down too"
+  "versionCode": 89,
+  "versionName": "11.6",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v11.6/MoreTube.apk",
+  "notes": "- Start a room shows its 4-digit code first, with Share, Chat and Leave. Sharing only happens when you tap Share\n- Watch together button in the Plex player, next to Watch on TV (green with the room count while you are in one)\n- Add the TV as a friend from the room, then invite it like any friend\n- Give a friend a nickname: tap them in Friends. It is what you see for them everywhere\n- Live chat closes with a quick flick down, from anywhere in it"
 }
