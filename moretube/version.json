@@ -1,6 +1,6 @@
 {
-  "versionCode": 79,
-  "versionName": "10.6",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.6/MoreTube.apk",
-  "notes": "- The TV shows up once in Play on a TV, by its name\n- Watch on TV in the Plex and Twitch players too: a button under the video sends it to MoreTube on the TV, from the same moment (Twitch: the same channel)"
+  "versionCode": 80,
+  "versionName": "10.7",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.7/MoreTube.apk",
+  "notes": "- Prime Video tab: Prime Video inside MoreTube, with Open app for anything that won't play in the page\n- Settings > Tabs: hide the Twitch or Prime Video tab\n- Plex rows use wide tiles\n- Plex on the TV: Play sends it straight to the TV while you're connected, and the TV remote has quality, subtitles and audio\n- Mark as unwatched on Plex movies, shows and episodes\n- Watch Together with Plex: anyone in the room can pause, play or skip, not only whoever started"
 }
