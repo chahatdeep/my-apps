@@ -12,9 +12,9 @@
     "notes": "Send to TV: send the video you are watching to Corgi TV and bring it back (Alt+T)."
   },
   "tv": {
-    "versionCode": 1,
-    "versionName": "1.0.0",
-    "apk": "https://github.com/chahatdeep/my-apps/releases/download/corgi-tv-v1.0.0/CorgiTV.apk",
-    "notes": "- Send to TV: send what you're watching to Corgi TV and carry on from the same moment\n- Playing on TV remote card with Bring back here\n- Corgi TV 1.0.0 for Android TV"
+    "versionCode": 2,
+    "versionName": "1.0.1",
+    "apk": "https://github.com/chahatdeep/my-apps/releases/download/corgi-tv-v1.0.1/CorgiTV.apk",
+    "notes": "Full-screen YouTube, ad blocking on YouTube, New tab and Tabs in the bar, replace or open in a new tab when sending, sandboxed players fixed."
   }
 }
