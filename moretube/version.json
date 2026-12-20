@@ -1,6 +1,6 @@
 {
-  "versionCode": 78,
-  "versionName": "10.5",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.5/MoreTube.apk",
-  "notes": "- Watch on TV in the Plex and Twitch players too: a button under the video sends it to MoreTube on the TV, from the same moment (Twitch: the same channel)"
+  "versionCode": 79,
+  "versionName": "10.6",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.6/MoreTube.apk",
+  "notes": "- The TV shows up once in Play on a TV, by its name\n- Watch on TV in the Plex and Twitch players too: a button under the video sends it to MoreTube on the TV, from the same moment (Twitch: the same channel)"
 }
