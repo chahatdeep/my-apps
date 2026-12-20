@@ -6,10 +6,10 @@
     "notes": "Mark bookmarks as working or broken, with Undo. Shows whether sync is signed in. Get sign-in from my PC. Blocks fake CAPTCHA and age-gate ad boxes."
   },
   "windows": {
-    "version": "1.3.5",
-    "zip": "https://github.com/chahatdeep/my-apps/releases/download/corgi-windows-v1.3.5/CorgiBrowser-windows.zip",
-    "sha256": "6d6caf32ba8dfd442d544ee6dce110f39ccf5f6e1cb6da68a0e48233486d9496",
-    "notes": "Ads blocked in Incorgito windows on YouTube. History opens faster and closes with Esc, Ctrl+H or a click outside. YouTube sponsored cards hidden."
+    "version": "1.3.6",
+    "zip": "https://github.com/chahatdeep/my-apps/releases/download/corgi-windows-v1.3.6/CorgiBrowser-windows.zip",
+    "sha256": "04daaa82a0f9bed1cda09343cec002ed6a205ddae24f38b142d774f8f7bfffc0",
+    "notes": "Sign in a phone from Settings > Sync. Mark bookmarks as working or broken, with Undo. Shows whether sync is signed in. Blocks fake CAPTCHA and age-gate ad boxes."
   },
   "tv": {
     "versionCode": 5,
