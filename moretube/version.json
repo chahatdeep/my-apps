@@ -1,6 +1,6 @@
 {
-  "versionCode": 84,
-  "versionName": "11.1",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v11.1/MoreTube.apk",
-  "notes": "- Your downloads tab is now called Offline, so the label fits\n- The selected tab follows the bar's rounded ends on Home and Offline"
+  "versionCode": 85,
+  "versionName": "11.2",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v11.2/MoreTube.apk",
+  "notes": "- Search on the TV from your phone: the TV remote has a search box, so you type with the phone's keyboard"
 }
