@@ -1,6 +1,6 @@
 {
-  "versionCode": 83,
-  "versionName": "11.0",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v11.0/MoreTube.apk",
-  "notes": "- Downloads has its own tab at the bottom right, with YouTube and Plex downloads together\n- Subscriptions and Downloads tabs can be hidden in settings, like Twitch and Prime\n- The settings button in the Plex and Twitch players is a gear\n- Tidier spacing: the selected tab and the filter chips under the YouTube logo"
+  "versionCode": 84,
+  "versionName": "11.1",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v11.1/MoreTube.apk",
+  "notes": "- Your downloads tab is now called Offline, so the label fits\n- The selected tab follows the bar's rounded ends on Home and Offline"
 }
