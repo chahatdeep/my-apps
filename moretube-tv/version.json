@@ -1,6 +1,6 @@
 {
-  "versionCode": 38,
-  "versionName": "5.7",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v5.7/MoreTubeTV.apk",
-  "notes": "- Sleep timer: press MENU, then Sleep timer for 15 min to 1 hour, or End of this video. It pauses and lets the TV sleep\n- Friends: phones in a room can add the TV as a friend and invite it later while MoreTube is open on it\n- Watch Together rooms use 4-digit codes, the same as the phone (an old 8-character room is dropped)\n- The room card no longer covers the MoreTube menu"
+  "versionCode": 39,
+  "versionName": "5.8",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v5.8/MoreTubeTV.apk",
+  "notes": "- Watch Together: when the room changes video, the TV switches straight to it (no more \"Who's watching\" screen)\n- Live streams can play above 480p: the TV now tells YouTube its real 1080p screen size"
 }
