@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "5.3",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v5.3/MoreTubeTV.apk",
-  "notes": "- Smooth start: the logo bounces in at full speed, then YouTube loads behind it\n- The start logo has the same rounded corners as the rest of MoreTube"
+  "versionCode": 35,
+  "versionName": "5.4",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v5.4/MoreTubeTV.apk",
+  "notes": "- The sidebar matches the phone: the selected item is a rounded box, with an even gap all round\n- At the top and bottom of the sidebar, the highlight follows its rounded ends"
 }
