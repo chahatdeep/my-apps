@@ -1,6 +1,6 @@
 {
-  "versionCode": 26,
-  "versionName": "4.5",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v4.5/MoreTubeTV.apk",
-  "notes": "- Phones find the TV reliably: MoreTube TV announces itself again after the Wi-Fi reconnects, the projector wakes up, or MoreTube comes back to the front"
+  "versionCode": 27,
+  "versionName": "4.6",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v4.6/MoreTubeTV.apk",
+  "notes": "- Phones find the TV reliably: MoreTube TV announces itself on the Wi-Fi once, cleanly, and again after the network changes (4.5 could trip over its own announcement)"
 }
