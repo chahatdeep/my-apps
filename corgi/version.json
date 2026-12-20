@@ -6,10 +6,10 @@
     "notes": "Corgi block list: blocks stream-site ad scripts and overlay ads."
   },
   "windows": {
-    "version": "1.3.3",
-    "zip": "https://github.com/chahatdeep/my-apps/releases/download/corgi-windows-v1.3.3/CorgiBrowser-windows.zip",
-    "sha256": "be92d2021e0d4aee50e837db936a8add26d7404a81d6b3f0a946cf1f8da7ba1e",
-    "notes": "Corgi block list: blocks stream-site ad scripts and overlay ads."
+    "version": "1.3.4",
+    "zip": "https://github.com/chahatdeep/my-apps/releases/download/corgi-windows-v1.3.4/CorgiBrowser-windows.zip",
+    "sha256": "f6fd45827bf0853e3be6b8454c1392eb525068c113c0047d7b1658b89e2458a8",
+    "notes": "Turning ad blocking off for a site now also turns off the Corgi block list there."
   },
   "tv": {
     "versionCode": 4,
