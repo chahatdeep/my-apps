@@ -1,6 +1,6 @@
 {
-  "versionCode": 82,
-  "versionName": "10.9",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.9/MoreTube.apk",
-  "notes": "- New start screen: the logo springs in as a rounded tile, matching the TV app\n- It fades out once your feed is ready"
+  "versionCode": 83,
+  "versionName": "11.0",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v11.0/MoreTube.apk",
+  "notes": "- Downloads has its own tab at the bottom right, with YouTube and Plex downloads together\n- Subscriptions and Downloads tabs can be hidden in settings, like Twitch and Prime\n- The settings button in the Plex and Twitch players is a gear\n- Tidier spacing: the selected tab and the filter chips under the YouTube logo"
 }
