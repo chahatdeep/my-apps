@@ -1,6 +1,6 @@
 {
-  "versionCode": 76,
-  "versionName": "10.3",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.3/MoreTube.apk",
-  "notes": "- Watch on TV: a button under every YouTube video and a TV button in the Plex player. It sends what you're watching to MoreTube on the TV, from the same moment\n- Plex on the TV picks up where the phone was, and the phone's remote controls it"
+  "versionCode": 77,
+  "versionName": "10.4",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.4/MoreTube.apk",
+  "notes": "- Play on a TV finds MoreTube TV even when the router hides it: the phone also checks your home network directly, and remembers the TV you used"
 }
