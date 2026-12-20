@@ -6,9 +6,9 @@
     "notes": "- Apple-style motion: buttons, rows and cards give a little when pressed and spring back\n- Notices, menus, sheets and tab swipes move on smooth springs that follow your finger\n- Corgi checks for updates every time it starts"
   },
   "windows": {
-    "version": "1.2.0",
-    "zip": "https://github.com/chahatdeep/my-apps/releases/download/corgi-windows-v1.2.0/CorgiBrowser-windows.zip",
-    "sha256": "09071c4b0392677792a926af7faa017a10dd9f9beb88cfb45e8f28a4adfa0c43",
-    "notes": "- Apple-style motion: buttons, tabs and rows give a little when pressed and spring back\n- Menus and popovers grow from where you clicked; tabs, pills and thumbs move on smooth springs"
+    "version": "1.2.1",
+    "zip": "https://github.com/chahatdeep/my-apps/releases/download/corgi-windows-v1.2.1/CorgiBrowser-windows.zip",
+    "sha256": "2baa876dbb1bad0de30571c802e48dc24caf878abb218dd5bcf0732cf4183f2b",
+    "notes": "- Small VPN pop-up under the VPN button: on/off, favourite countries, Check my IP, More options\n- New power button beside it turns the VPN on or off in one press\n- New start page: corgi icon, search box, your most visited sites with their icons, VPN status, streams grid"
   }
 }
