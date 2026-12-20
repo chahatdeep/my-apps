@@ -6,10 +6,10 @@
     "notes": "Fixes the false sandbox message on stream sites, full-screen YouTube, YouTube ad handling, replace or open in a new tab on the TV."
   },
   "windows": {
-    "version": "1.3.0",
-    "zip": "https://github.com/chahatdeep/my-apps/releases/download/corgi-windows-v1.3.0/CorgiBrowser-windows.zip",
-    "sha256": "c480c05472a41122cae4de47d5c61ff033370dbec0087ab5cf0882c89d7ababf",
-    "notes": "Send to TV: send the video you are watching to Corgi TV and bring it back (Alt+T)."
+    "version": "1.3.2",
+    "zip": "https://github.com/chahatdeep/my-apps/releases/download/corgi-windows-v1.3.2/CorgiBrowser-windows.zip",
+    "sha256": "98870a7a7dabb77896aed2a00bfaf5fa062129869ddc64738fe93d57ba13a034",
+    "notes": "Send to TV: replace what is playing or open it in a new tab. Fixes the false sandbox message on stream sites."
   },
   "tv": {
     "versionCode": 3,
