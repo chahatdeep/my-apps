@@ -1,6 +1,6 @@
 {
-  "versionCode": 39,
-  "versionName": "5.8",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v5.8/MoreTubeTV.apk",
-  "notes": "- Watch Together: when the room changes video, the TV switches straight to it (no more \"Who's watching\" screen)\n- Live streams can play above 480p: the TV now tells YouTube its real 1080p screen size"
+  "versionCode": 40,
+  "versionName": "5.9",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v5.9/MoreTubeTV.apk",
+  "notes": "- A clear rounded ring around the picked video, so you can see where you are\n- A soft tick as you move with the remote (switch it off in the MoreTube menu, under Playback)\n- Notes like \"someone joined\" drop in as a small pill at the top edge\n- The room badge shows everything for a moment, then shrinks to the number watching\n- Cleaner Description and Join buttons under the player\n- Live streams stay out of Continue watching"
 }
