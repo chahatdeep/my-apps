@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "4.7",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v4.7/MoreTubeTV.apk",
-  "notes": "- Updates show up sooner: MoreTube TV looks for a new version when it comes back on screen and every half hour, never in the middle of a video\n- Phones find the TV reliably: MoreTube TV announces itself on the Wi-Fi once, cleanly, and again after the network changes (4.5 could trip over its own announcement)"
+  "versionCode": 29,
+  "versionName": "4.8",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v4.8/MoreTubeTV.apk",
+  "notes": "- Phones find the TV by name again, even when Android keeps the old name busy after an update\n- Updates show up sooner: MoreTube TV looks for a new version when it comes back on screen and every half hour, never in the middle of a video\n- Phones find the TV reliably: MoreTube TV announces itself on the Wi-Fi once, cleanly, and again after the network changes (4.5 could trip over its own announcement)"
 }
