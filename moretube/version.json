@@ -1,6 +1,6 @@
 {
-  "versionCode": 81,
-  "versionName": "10.8",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.8/MoreTube.apk",
-  "notes": "- Like, dislike, Share and Download buttons are back under the video\n- Channel name and subscribers next to the avatar\n- Like and dislike in one pill, action buttons scroll sideways"
+  "versionCode": 82,
+  "versionName": "10.9",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.9/MoreTube.apk",
+  "notes": "- New start screen: the logo springs in as a rounded tile, matching the TV app\n- It fades out once your feed is ready"
 }
