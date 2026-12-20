@@ -1,9 +1,9 @@
 {
   "android": {
-    "versionCode": 9,
-    "versionName": "1.4.4",
-    "apk": "https://github.com/chahatdeep/my-apps/releases/download/corgi-android-v1.4.4/CorgiBrowser.apk",
-    "notes": "YouTube Incorgito button in the address bar: reopen a video or search in Incorgito, and leave again. YouTube sponsored cards hidden."
+    "versionCode": 10,
+    "versionName": "1.4.5",
+    "apk": "https://github.com/chahatdeep/my-apps/releases/download/corgi-android-v1.4.5/CorgiBrowser.apk",
+    "notes": "Mark bookmarks as working or broken, with Undo. Shows whether sync is signed in. Get sign-in from my PC. Blocks fake CAPTCHA and age-gate ad boxes."
   },
   "windows": {
     "version": "1.3.5",
