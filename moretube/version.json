@@ -1,6 +1,6 @@
 {
-  "versionCode": 92,
-  "versionName": "11.9",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v11.9/MoreTube.apk",
-  "notes": "- When someone turns on their camera, you are asked: Just watch, Turn on my video, or Not now\n- Just watch shows the others without using your camera or mic\n- Others' videos come first; your own preview stays hidden unless you tap Show me\n- The call keeps going in the floating window\n- Camera buttons in the Plex room panel and in Live chat"
+  "versionCode": 93,
+  "versionName": "12.0",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.0/MoreTube.apk",
+  "notes": "- Incognito: settings, Privacy. YouTube opens signed out in a separate profile, and nothing you watch is kept. Tap the Incognito badge to turn it off; your account is back as it was"
 }
