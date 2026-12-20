@@ -1,6 +1,6 @@
 {
-  "versionCode": 36,
-  "versionName": "5.5",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v5.5/MoreTubeTV.apk",
-  "notes": "- Continue watching on Home: YouTube videos and Plex movies and episodes you stopped partway, in one row above the others. Press Up from the first row\n- Search from your phone: the TV remote on the phone has a search box that searches on the TV"
+  "versionCode": 37,
+  "versionName": "5.6",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v5.6/MoreTubeTV.apk",
+  "notes": "- Hold OK on a card in Continue watching: Play, Mark as watched (Plex) or Remove from Continue watching"
 }
