@@ -1,6 +1,6 @@
 {
-  "versionCode": 87,
-  "versionName": "11.4",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v11.4/MoreTube.apk",
-  "notes": "- Menus and settings close with a quick flick down: no need to drag them all the way"
+  "versionCode": 88,
+  "versionName": "11.5",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v11.5/MoreTube.apk",
+  "notes": "- No more lasting \"Ready for invites\" notification. MoreTube shows one only while you are in a Watch Together room, with a Leave room button\n- Invites from friends now arrive while MoreTube is open\n- Comments and descriptions close with a quick flick down too"
 }
