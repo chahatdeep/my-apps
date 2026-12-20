@@ -1,6 +1,6 @@
 {
-  "versionCode": 85,
-  "versionName": "11.2",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v11.2/MoreTube.apk",
-  "notes": "- Search on the TV from your phone: the TV remote has a search box, so you type with the phone's keyboard"
+  "versionCode": 86,
+  "versionName": "11.3",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v11.3/MoreTube.apk",
+  "notes": "- Hold a card in Continue watching: Download, Mark as watched (Plex) or Remove from Continue watching"
 }
