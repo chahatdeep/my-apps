@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "4.1",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v4.1/MoreTubeTV.apk",
-  "notes": "- A fun start: the MoreTube icon springs in with a glow and its name lands letter by letter (no more YouTube logo first)\n- Plex and Twitch screens are cleaner and fit more: smaller cards, three rows on screen, a one-line header for what's focused\n- Smoother sidebar: the labels slide out with the panel instead of popping in\n- Play on TV from the phone now works for Plex too, and the phone's remote buttons control Plex on the TV\n- Fixed: rows scrolled to the wrong place when moving down quickly"
+  "versionCode": 23,
+  "versionName": "4.2",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v4.2/MoreTubeTV.apk",
+  "notes": "- The whole screen is MoreTube's: no navigation bar or gesture handle at the bottom (Android asks once to confirm full screen: press OK on Got it)\n- A fun start: the MoreTube icon springs in with a glow and its name lands letter by letter (no more YouTube logo first)\n- Plex and Twitch screens are cleaner and fit more: smaller cards, three rows on screen, a one-line header for what's focused\n- Smoother sidebar: the labels slide out with the panel instead of popping in\n- Play on TV from the phone now works for Plex too, and the phone's remote buttons control Plex on the TV\n- Fixed: rows scrolled to the wrong place when moving down quickly"
 }
