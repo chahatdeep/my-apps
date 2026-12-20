@@ -1,14 +1,20 @@
 {
   "android": {
-    "versionCode": 4,
-    "versionName": "1.3.0",
-    "apk": "https://github.com/chahatdeep/my-apps/releases/download/corgi-android-v1.3.0/CorgiBrowser.apk",
-    "notes": "- Apple-style motion: buttons, rows and cards give a little when pressed and spring back\n- Notices, menus, sheets and tab swipes move on smooth springs that follow your finger\n- Corgi checks for updates every time it starts"
+    "versionCode": 5,
+    "versionName": "1.4.0",
+    "apk": "https://github.com/chahatdeep/my-apps/releases/download/corgi-android-v1.4.0/CorgiBrowser.apk",
+    "notes": "- Send to TV: send what you're watching to Corgi TV and carry on from the same moment\n- Playing on TV remote card with Bring back here\n- Corgi TV 1.0.0 for Android TV"
   },
   "windows": {
     "version": "1.2.1",
     "zip": "https://github.com/chahatdeep/my-apps/releases/download/corgi-windows-v1.2.1/CorgiBrowser-windows.zip",
     "sha256": "2baa876dbb1bad0de30571c802e48dc24caf878abb218dd5bcf0732cf4183f2b",
     "notes": "- Small VPN pop-up under the VPN button: on/off, favourite countries, Check my IP, More options\n- New power button beside it turns the VPN on or off in one press\n- New start page: corgi icon, search box, your most visited sites with their icons, VPN status, streams grid"
+  },
+  "tv": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "apk": "https://github.com/chahatdeep/my-apps/releases/download/corgi-tv-v1.0.0/CorgiTV.apk",
+    "notes": "- Send to TV: send what you're watching to Corgi TV and carry on from the same moment\n- Playing on TV remote card with Bring back here\n- Corgi TV 1.0.0 for Android TV"
   }
 }
