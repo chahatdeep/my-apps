@@ -1,6 +1,6 @@
 {
-  "versionCode": 80,
-  "versionName": "10.7",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.7/MoreTube.apk",
-  "notes": "- Prime Video tab: Prime Video inside MoreTube, with Open app for anything that won't play in the page\n- Settings > Tabs: hide the Twitch or Prime Video tab\n- Plex rows use wide tiles\n- Plex on the TV: Play sends it straight to the TV while you're connected, and the TV remote has quality, subtitles and audio\n- Mark as unwatched on Plex movies, shows and episodes\n- Watch Together with Plex: anyone in the room can pause, play or skip, not only whoever started"
+  "versionCode": 81,
+  "versionName": "10.8",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.8/MoreTube.apk",
+  "notes": "- Like, dislike, Share and Download buttons are back under the video\n- Channel name and subscribers next to the avatar\n- Like and dislike in one pill, action buttons scroll sideways"
 }
