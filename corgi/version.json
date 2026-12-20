@@ -6,10 +6,10 @@
     "notes": "YouTube Incorgito button in the address bar: reopen a video or search in Incorgito, and leave again. YouTube sponsored cards hidden."
   },
   "windows": {
-    "version": "1.3.4",
-    "zip": "https://github.com/chahatdeep/my-apps/releases/download/corgi-windows-v1.3.4/CorgiBrowser-windows.zip",
-    "sha256": "f6fd45827bf0853e3be6b8454c1392eb525068c113c0047d7b1658b89e2458a8",
-    "notes": "Turning ad blocking off for a site now also turns off the Corgi block list there."
+    "version": "1.3.5",
+    "zip": "https://github.com/chahatdeep/my-apps/releases/download/corgi-windows-v1.3.5/CorgiBrowser-windows.zip",
+    "sha256": "6d6caf32ba8dfd442d544ee6dce110f39ccf5f6e1cb6da68a0e48233486d9496",
+    "notes": "Ads blocked in Incorgito windows on YouTube. History opens faster and closes with Esc, Ctrl+H or a click outside. YouTube sponsored cards hidden."
   },
   "tv": {
     "versionCode": 4,
