@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "3.3",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v3.3/MoreTubeTV.apk",
-  "notes": "- Twitch: while a stream plays, Right hides the chat and Left brings it back. It stays how you left it\n- Twitch ads that slipped past the cover are now caught: MoreTube also reads the player's own ad label\n- A glass sidebar: icons on the left, press Left or Back to open it"
+  "versionCode": 21,
+  "versionName": "4.0",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v4.0/MoreTubeTV.apk",
+  "notes": "- Plex on the TV: link your account with a code, browse your libraries in rows, open movies and shows, and play with the remote (OK pauses, Left and Right jump, Back closes). Resume points sync with Plex\n- Watch Together with Plex: the TV and phones in a room watch the same Plex movie or episode in sync\n- Twitch is now native on the TV: live channels and categories in rows, Auto quality, ads covered and muted, chat on the right (Left and Right show and hide it), Up and Down change channel\n- Smoother: the sidebar opens without redrawing, lighter shadows on focused tiles"
 }
