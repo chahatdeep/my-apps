@@ -1,9 +1,9 @@
 {
   "android": {
-    "versionCode": 8,
-    "versionName": "1.4.3",
-    "apk": "https://github.com/chahatdeep/my-apps/releases/download/corgi-android-v1.4.3/CorgiBrowser.apk",
-    "notes": "Corgi block list: blocks stream-site ad scripts and overlay ads."
+    "versionCode": 9,
+    "versionName": "1.4.4",
+    "apk": "https://github.com/chahatdeep/my-apps/releases/download/corgi-android-v1.4.4/CorgiBrowser.apk",
+    "notes": "YouTube Incorgito button in the address bar: reopen a video or search in Incorgito, and leave again. YouTube sponsored cards hidden."
   },
   "windows": {
     "version": "1.3.4",
