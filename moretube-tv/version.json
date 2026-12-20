@@ -1,6 +1,6 @@
 {
-  "versionCode": 37,
-  "versionName": "5.6",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v5.6/MoreTubeTV.apk",
-  "notes": "- Hold OK on a card in Continue watching: Play, Mark as watched (Plex) or Remove from Continue watching"
+  "versionCode": 38,
+  "versionName": "5.7",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v5.7/MoreTubeTV.apk",
+  "notes": "- Sleep timer: press MENU, then Sleep timer for 15 min to 1 hour, or End of this video. It pauses and lets the TV sleep\n- Friends: phones in a room can add the TV as a friend and invite it later while MoreTube is open on it\n- Watch Together rooms use 4-digit codes, the same as the phone (an old 8-character room is dropped)\n- The room card no longer covers the MoreTube menu"
 }
