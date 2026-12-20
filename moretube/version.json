@@ -1,6 +1,6 @@
 {
-  "versionCode": 86,
-  "versionName": "11.3",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v11.3/MoreTube.apk",
-  "notes": "- Hold a card in Continue watching: Download, Mark as watched (Plex) or Remove from Continue watching"
+  "versionCode": 87,
+  "versionName": "11.4",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v11.4/MoreTube.apk",
+  "notes": "- Menus and settings close with a quick flick down: no need to drag them all the way"
 }
