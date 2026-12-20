@@ -1,6 +1,6 @@
 {
-  "versionCode": 91,
-  "versionName": "11.8",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v11.8/MoreTube.apk",
-  "notes": "- Camera in Watch Together: in a room, tap Camera. Bubbles sit top right; drag them anywhere, pinch to resize, tap for mic, flip and end. The mic starts off\n- Plex player in a room: who is there, the latest chat, and Chat, Share and Leave under the video\n- Watch together button in the Plex player's top bar, as in YouTube\n- The room notification says who you are connected with\n- The start animation no longer gets cut off at the top"
+  "versionCode": 92,
+  "versionName": "11.9",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v11.9/MoreTube.apk",
+  "notes": "- When someone turns on their camera, you are asked: Just watch, Turn on my video, or Not now\n- Just watch shows the others without using your camera or mic\n- Others' videos come first; your own preview stays hidden unless you tap Show me\n- The call keeps going in the floating window\n- Camera buttons in the Plex room panel and in Live chat"
 }
