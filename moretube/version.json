@@ -1,6 +1,6 @@
 {
-  "versionCode": 75,
-  "versionName": "10.2",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.2/MoreTube.apk",
-  "notes": "- Swipe down to close comments, descriptions and menus on YouTube videos and Shorts. From the top of a list it closes; further down it scrolls back up first\n- The Back to pill stays out of the way while comments or a menu are open, and names the show instead of the episode"
+  "versionCode": 76,
+  "versionName": "10.3",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.3/MoreTube.apk",
+  "notes": "- Watch on TV: a button under every YouTube video and a TV button in the Plex player. It sends what you're watching to MoreTube on the TV, from the same moment\n- Plex on the TV picks up where the phone was, and the phone's remote controls it"
 }
