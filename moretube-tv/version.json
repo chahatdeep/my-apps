@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "5.1",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v5.1/MoreTubeTV.apk",
-  "notes": "- Home scrolls smoother: the colour glow is lighter and sits only above the rows\n- The glow changes once you stop on a video, not for every card you pass"
+  "versionCode": 33,
+  "versionName": "5.2",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v5.2/MoreTubeTV.apk",
+  "notes": "- Smooth start: the logo bounces in at full speed, then YouTube loads behind it\n- Simpler intro without the glow rings"
 }
