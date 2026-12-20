@@ -1,6 +1,6 @@
 {
-  "versionCode": 77,
-  "versionName": "10.4",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.4/MoreTube.apk",
-  "notes": "- Play on a TV finds MoreTube TV even when the router hides it: the phone also checks your home network directly, and remembers the TV you used"
+  "versionCode": 78,
+  "versionName": "10.5",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v10.5/MoreTube.apk",
+  "notes": "- Watch on TV in the Plex and Twitch players too: a button under the video sends it to MoreTube on the TV, from the same moment (Twitch: the same channel)"
 }
