@@ -1,6 +1,6 @@
 {
-  "versionCode": 30,
-  "versionName": "4.9",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v4.9/MoreTubeTV.apk",
-  "notes": "- Plex plays smoother: Auto quality converts big or 4K files instead of struggling with them\n- Plex settings in the player: press Down for quality, subtitles and audio (also from the phone's remote)\n- Prime Video in the sidebar (opens the Prime Video app)\n- Hide Twitch or Prime Video from the sidebar in the MoreTube menu\n- Plex rows use wide tiles, and details have Mark watched / Mark unwatched\n- Watch Together with Plex: anyone in the room can pause, play or skip, not only whoever started"
+  "versionCode": 31,
+  "versionName": "5.0",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v5.0/MoreTubeTV.apk",
+  "notes": "- Home has a soft glow in the colours of the video you are on\n- Rounder cards with a softer lift and clearer time badges"
 }
