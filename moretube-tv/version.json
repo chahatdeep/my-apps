@@ -1,6 +1,6 @@
 {
-  "versionCode": 35,
-  "versionName": "5.4",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v5.4/MoreTubeTV.apk",
-  "notes": "- The sidebar matches the phone: the selected item is a rounded box, with an even gap all round\n- At the top and bottom of the sidebar, the highlight follows its rounded ends"
+  "versionCode": 36,
+  "versionName": "5.5",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v5.5/MoreTubeTV.apk",
+  "notes": "- Continue watching on Home: YouTube videos and Plex movies and episodes you stopped partway, in one row above the others. Press Up from the first row\n- Search from your phone: the TV remote on the phone has a search box that searches on the TV"
 }
