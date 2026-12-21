@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 13,
-    "versionName": "1.4.8",
-    "apk": "https://github.com/chahatdeep/my-apps/releases/download/corgi-android-v1.4.8/CorgiBrowser.apk",
-    "notes": "Sync: one tap Sign in with Google, using the account already on the phone."
+    "versionCode": 14,
+    "versionName": "1.4.9",
+    "apk": "https://github.com/chahatdeep/my-apps/releases/download/corgi-android-v1.4.9/CorgiBrowser.apk",
+    "notes": "Settings now lists your other signed-in Corgi devices."
   },
   "windows": {
-    "version": "1.3.9",
-    "zip": "https://github.com/chahatdeep/my-apps/releases/download/corgi-windows-v1.3.9/CorgiBrowser-windows.zip",
-    "sha256": "4cfeb323695176c1ec898ad508645b0875e3649faf4b33914dbc33e688ba3f25",
-    "notes": "Install a site as an app: its own window, taskbar entry, and Start menu and desktop shortcuts. Manage them in Settings, Apps."
+    "version": "1.3.10",
+    "zip": "https://github.com/chahatdeep/my-apps/releases/download/corgi-windows-v1.3.10/CorgiBrowser-windows.zip",
+    "sha256": "c98129fefbe9bbb4a0130cfd0058d1d9a09e420878fa26077933cd5644c76b66",
+    "notes": "Settings now lists your other signed-in Corgi devices."
   },
   "tv": {
     "versionCode": 5,
