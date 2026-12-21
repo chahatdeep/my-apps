@@ -1,6 +1,6 @@
 {
-  "versionCode": 93,
-  "versionName": "12.0",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.0/MoreTube.apk",
-  "notes": "- Incognito: settings, Privacy. YouTube opens signed out in a separate profile, and nothing you watch is kept. Tap the Incognito badge to turn it off; your account is back as it was"
+  "versionCode": 94,
+  "versionName": "12.1",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.1/MoreTube.apk",
+  "notes": "- Plex plays the file itself at Original quality, so your server no longer converts it (no more stutter)\n- Subtitles come as their own track instead of being drawn into the video\n- A lower quality, picked in the gear menu, still has your server convert it"
 }
