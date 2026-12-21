@@ -1,15 +1,15 @@
 {
   "android": {
-    "versionCode": 14,
-    "versionName": "1.4.9",
-    "apk": "https://github.com/chahatdeep/my-apps/releases/download/corgi-android-v1.4.9/CorgiBrowser.apk",
-    "notes": "Settings now lists your other signed-in Corgi devices."
+    "versionCode": 15,
+    "versionName": "1.4.10",
+    "apk": "https://github.com/chahatdeep/my-apps/releases/download/corgi-android-v1.4.10/CorgiBrowser.apk",
+    "notes": "Use the VPN login from another of your devices (Settings, Devices). On the PC, plain pages are readable again and Dark pages works on newly opened pages."
   },
   "windows": {
-    "version": "1.3.10",
-    "zip": "https://github.com/chahatdeep/my-apps/releases/download/corgi-windows-v1.3.10/CorgiBrowser-windows.zip",
-    "sha256": "c98129fefbe9bbb4a0130cfd0058d1d9a09e420878fa26077933cd5644c76b66",
-    "notes": "Settings now lists your other signed-in Corgi devices."
+    "version": "1.3.11",
+    "zip": "https://github.com/chahatdeep/my-apps/releases/download/corgi-windows-v1.3.11/CorgiBrowser-windows.zip",
+    "sha256": "9b482d38193e064337809add42aba9ab2e709f82645c2ba62b721189256f88fc",
+    "notes": "Use the VPN login from another of your devices (Settings, Devices). On the PC, plain pages are readable again and Dark pages works on newly opened pages."
   },
   "tv": {
     "versionCode": 5,
