@@ -6,10 +6,10 @@
     "notes": "Sync: one tap Sign in with Google, using the account already on the phone."
   },
   "windows": {
-    "version": "1.3.8",
-    "zip": "https://github.com/chahatdeep/my-apps/releases/download/corgi-windows-v1.3.8/CorgiBrowser-windows.zip",
-    "sha256": "b2108e40b3c806f50ad1a5d12522728434d0911838a507193fa957e478e00c1e",
-    "notes": "Sync: plain Sign in with Google, no setup. Reopen closed tab is back in the menu. History opens faster."
+    "version": "1.3.9",
+    "zip": "https://github.com/chahatdeep/my-apps/releases/download/corgi-windows-v1.3.9/CorgiBrowser-windows.zip",
+    "sha256": "4cfeb323695176c1ec898ad508645b0875e3649faf4b33914dbc33e688ba3f25",
+    "notes": "Install a site as an app: its own window, taskbar entry, and Start menu and desktop shortcuts. Manage them in Settings, Apps."
   },
   "tv": {
     "versionCode": 5,
