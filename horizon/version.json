@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v1.5/Horizon-1.5.apk",
-  "notes": "- The page left of Home now uses the full width of the screen\n- Remove, add back and reorder its cards: tap the three dots on a card, or Customize page at the bottom\n- Stories can show headlines only (Topics, then Headlines only)\n- A quick flick down closes the app library; no more long drag"
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v1.6/Horizon-1.6.apk",
+  "notes": "- Each card on the page left of Home comes in three sizes: Compact, Standard and Detailed. Pick one in the card's three-dot menu or in Customize page\n- Detailed weather adds 12 hours, 7 days, wind, humidity, sunrise and sunset\n- Detailed Up next shows 14 days; Compact shows just the next event\n- Compact stories are dense rows with a small picture (this replaces Headlines only)"
 }
