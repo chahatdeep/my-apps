@@ -1,6 +1,6 @@
 {
-  "versionCode": 94,
-  "versionName": "12.1",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.1/MoreTube.apk",
-  "notes": "- Plex plays the file itself at Original quality, so your server no longer converts it (no more stutter)\n- Subtitles come as their own track instead of being drawn into the video\n- A lower quality, picked in the gear menu, still has your server convert it"
+  "versionCode": 95,
+  "versionName": "12.2",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.2/MoreTube.apk",
+  "notes": "- Tapping a Short plays that Short, even after using Curious\n- One swipe moves exactly one Short, including near the end of a Short and in car mode"
 }
