@@ -1,6 +1,6 @@
 {
-  "versionCode": 95,
-  "versionName": "12.2",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.2/MoreTube.apk",
-  "notes": "- Tapping a Short plays that Short, even after using Curious\n- One swipe moves exactly one Short, including near the end of a Short and in car mode"
+  "versionCode": 96,
+  "versionName": "12.3",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.3/MoreTube.apk",
+  "notes": "- Download from the three-dots menu on any video: Home, search, channels, related videos and Shorts\n- The same menu also offers Remove download, Remove from Continue watching, Add to the room's queue and Play on TV when they apply"
 }
