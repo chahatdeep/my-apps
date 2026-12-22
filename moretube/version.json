@@ -1,6 +1,6 @@
 {
-  "versionCode": 96,
-  "versionName": "12.3",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.3/MoreTube.apk",
-  "notes": "- Download from the three-dots menu on any video: Home, search, channels, related videos and Shorts\n- The same menu also offers Remove download, Remove from Continue watching, Add to the room's queue and Play on TV when they apply"
+  "versionCode": 97,
+  "versionName": "12.4",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.4/MoreTube.apk",
+  "notes": "- Notifications: a bell next to search with your unread count, and a page with All, Comments and Mentions\n- Three dots on a notification: hide it, turn off the channel, download or mark as watched\n- Mark as watched on any video. Videos you finish are marked for you\n- Tidier Downloads header when nothing is saved"
 }
