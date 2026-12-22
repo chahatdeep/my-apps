@@ -1,6 +1,6 @@
 {
-  "versionCode": 97,
-  "versionName": "12.4",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.4/MoreTube.apk",
-  "notes": "- Notifications: a bell next to search with your unread count, and a page with All, Comments and Mentions\n- Three dots on a notification: hide it, turn off the channel, download or mark as watched\n- Mark as watched on any video. Videos you finish are marked for you\n- Tidier Downloads header when nothing is saved"
+  "versionCode": 98,
+  "versionName": "12.5",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.5/MoreTube.apk",
+  "notes": "- Notifications: swipe down to refresh\n- Notifications: now asks for the channel you are using, which may bring back missing newer and older ones\n- An open notifications list refreshes when you come back to MoreTube"
 }
