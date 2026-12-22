@@ -1,6 +1,6 @@
 {
-  "versionCode": 98,
-  "versionName": "12.5",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.5/MoreTube.apk",
-  "notes": "- Notifications: swipe down to refresh\n- Notifications: now asks for the channel you are using, which may bring back missing newer and older ones\n- An open notifications list refreshes when you come back to MoreTube"
+  "versionCode": 99,
+  "versionName": "12.6",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.6/MoreTube.apk",
+  "notes": "- Notifications: reads YouTube's newer inbox, so recent and older ones should show up\n- Notifications: swipe down to refresh works even when your finger drifts sideways"
 }
