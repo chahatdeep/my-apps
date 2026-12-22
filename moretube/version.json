@@ -1,6 +1,6 @@
 {
-  "versionCode": 99,
-  "versionName": "12.6",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.6/MoreTube.apk",
-  "notes": "- Notifications: reads YouTube's newer inbox, so recent and older ones should show up\n- Notifications: swipe down to refresh works even when your finger drifts sideways"
+  "versionCode": 100,
+  "versionName": "12.7",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.7/MoreTube.apk",
+  "notes": "- Fixed: the \"You're offline\" message no longer shows up when you are online"
 }
