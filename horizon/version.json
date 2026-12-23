@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "2.4",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v2.4/Horizon-2.4.apk",
-  "notes": "- New settings: topics with their own screens, checkmark lists, new switches and sliders, and search over everything\n- Focus modes are now different from each other: Sleep dims the screen and lets only alarms through, Work brings mail, calendar and chat, Workout keeps the sound on with music and health, Creativity has the camera and notes\n- The mode that is on opens to show its apps. Choose them with the three dots\nNew in 2.3:\n- Focus page, one swipe further left than the stories: Do Not Disturb, Sleep, Work, Workout and Creativity. Tap to start, the three dots set how long, how quiet, badges and an app to open\n- Dark icons: every app as one gold symbol on a charcoal plate, also apps without a themed icon\n- Gold, silver or a color from your wallpaper: Settings, App icons, Dark icon color\n- Settings, App icons, Icon style brings the original colors back"
+  "versionCode": 17,
+  "versionName": "2.4.1",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v2.4.1/Horizon-2.4.1.apk",
+  "notes": "- Fixed: pulling down on Discover brings new stories again, every time\n- Fixed: Discover updates by itself again when you open it\nNew in 2.4:\n- New settings: topics with their own screens, checkmark lists, new switches and sliders, and search over everything\n- Focus modes are now different from each other: Sleep dims the screen and lets only alarms through, Work brings mail, calendar and chat, Workout keeps the sound on with music and health, Creativity has the camera and notes\n- The mode that is on opens to show its apps. Choose them with the three dots"
 }
