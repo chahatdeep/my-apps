@@ -1,6 +1,6 @@
 {
-  "versionCode": 101,
-  "versionName": "12.8",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.8/MoreTube.apk",
-  "notes": "- Fixed: Plex now connects away from home, not only on your home Wi-Fi\n- Plex finds your server again by itself when you change networks"
+  "versionCode": 102,
+  "versionName": "12.9",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.9/MoreTube.apk",
+  "notes": "- Fixed: the app closed when a second ad came up on a Twitch stream\n- Fixed: Twitch chat could stay empty after you changed channels\n- Unplugging headphones now shows as paused in Twitch and Plex, so one tap plays again"
 }
