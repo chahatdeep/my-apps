@@ -1,6 +1,6 @@
 {
-  "versionCode": 103,
-  "versionName": "13.0",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v13.0/MoreTube.apk",
-  "notes": "- Shorts: a new seek bar, clear of the tabs. Drag it or tap a spot to jump there\n- Shorts: swiping up or down near the bottom now changes the Short every time"
+  "versionCode": 104,
+  "versionName": "13.1",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v13.1/MoreTube.apk",
+  "notes": "- GIFs in comments now show, on Shorts and on videos\n- Tap a photo in a post to see it full screen: swipe between photos, pinch or double tap to zoom, pull down to close\n- The three dots on a post can hide it, or hide its whole channel (videos too) from Home. Undo hidden channels in settings\n- Pinch to fill the screen in full screen works again\n- Links and app shortcuts open in front of Plex, Twitch or a playing video, not behind them\n- The \"end of this video\" sleep timer keeps working when the next video starts\n- Closing the small player and opening another video no longer gets stuck\n- Plex keeps its place after a pause, long downloads survive a weak connection, and taps on the Downloads page no longer get lost"
 }
