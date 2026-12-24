@@ -1,6 +1,6 @@
 {
-  "versionCode": 100,
-  "versionName": "12.7",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.7/MoreTube.apk",
-  "notes": "- Fixed: the \"You're offline\" message no longer shows up when you are online"
+  "versionCode": 101,
+  "versionName": "12.8",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.8/MoreTube.apk",
+  "notes": "- Fixed: Plex now connects away from home, not only on your home Wi-Fi\n- Plex finds your server again by itself when you change networks"
 }
