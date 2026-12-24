@@ -1,6 +1,6 @@
 {
-  "versionCode": 102,
-  "versionName": "12.9",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v12.9/MoreTube.apk",
-  "notes": "- Fixed: the app closed when a second ad came up on a Twitch stream\n- Fixed: Twitch chat could stay empty after you changed channels\n- Unplugging headphones now shows as paused in Twitch and Plex, so one tap plays again"
+  "versionCode": 103,
+  "versionName": "13.0",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v13.0/MoreTube.apk",
+  "notes": "- Shorts: a new seek bar, clear of the tabs. Drag it or tap a spot to jump there\n- Shorts: swiping up or down near the bottom now changes the Short every time"
 }
