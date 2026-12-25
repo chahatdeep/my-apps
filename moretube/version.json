@@ -1,6 +1,6 @@
 {
-  "versionCode": 105,
-  "versionName": "13.2",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v13.2/MoreTube.apk",
-  "notes": "- The small window: drag it from anywhere, throw it to a side, pinch to resize. Push it off the edge to tuck it away\n- Its buttons fade while it plays\n- Plex: every playback setting under the gear: version, speed, subtitle timing and style, chapters, volume boost, repeat, sleep timer, subtitle search\n- Fixed: Plex could get stuck at 2x\n- Fixed: swiping down in Plex goes back to Plex\n- Shorts: scrolling back returns to the first Short you opened\n- Fixed: a Short paused when you let go after holding for 2x\n- Shorts: notices and captions no longer sit under the seek bar and title\n- Comments look like YouTube's app\n- Fixed: black bands above and below a video"
+  "versionCode": 106,
+  "versionName": "13.3",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v13.3/MoreTube.apk",
+  "notes": "- Shorts no longer start over a second in, and changing the quality keeps your place\n- No more black bands above and below a video on its page\n- The colored strip under the video is gone\n- The comment shown under a video is no longer cut off"
 }
