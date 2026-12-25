@@ -1,6 +1,6 @@
 {
-  "versionCode": 44,
-  "versionName": "6.3",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v6.3/MoreTubeTV.apk",
-  "notes": "- Plex: browse every library on your server. Press Libraries at the top of Plex\n- Plex: each library has Recommended, Browse, Collections, Playlists and Categories\n- Plex: sort and filter a library by what your server offers. Each library remembers your choice\n- Plex: My Lists shows your Watchlist and playlists, and says when a title is not on your server\n- Plex: add a title to your Watchlist, or remove it, from the title's page\n- Plex: the selected poster opens into a wide card with artwork and details\n- Pressing Home now pauses Plex and Twitch\n- Sidebar: your picture is no longer cut off, and the edge is cleaner"
+  "versionCode": 45,
+  "versionName": "6.4",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v6.4/MoreTubeTV.apk",
+  "notes": "- Twitch: channel pages with past broadcasts, highlights, uploads and top clips\n- Twitch: videos and clips play with a time bar, chapters, speed, quality and chat replay\n- Twitch: videos go on where you stopped\n- Twitch: go back in a live stream or watch it from the start, if the channel records it\n- Twitch: search for channels and categories, and pick from your recent searches\n- Twitch: the 100 most watched categories, with streams sorted and in the language you pick\n- Twitch: names of cards you have passed no longer show under the sidebar\n- Plex and Twitch: Back returns to the card you opened"
 }
