@@ -1,6 +1,6 @@
 {
-  "versionCode": 43,
-  "versionName": "6.2",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v6.2/MoreTubeTV.apk",
-  "notes": "- Plex player: new settings menu (press Down) for quality, speed, chapters, audio, volume boost, picture size, repeat and playback info\n- Plex: pick between versions of the same movie, such as 4K and 1080p\n- Plex subtitles: fix the timing, and choose size, color, background and position\n- Plex: turn autoplay of the next episode on or off, and skip intros and credits on their own\n- Plex: a new video always starts at normal speed, and OK after the end plays it again\n- Twitch: choose the stream quality. Hold OK, then Stream quality\n- Twitch: chat no longer shows lines from the channel you just left\n- Plex and Twitch: OK now really tries again after a stream stops, and losing the sound to another app counts as a pause\n- A YouTube video sent from the phone now opens in front of Plex and Twitch\n- Sleep timer: End of this video still works after you change videos"
+  "versionCode": 44,
+  "versionName": "6.3",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v6.3/MoreTubeTV.apk",
+  "notes": "- Plex: browse every library on your server. Press Libraries at the top of Plex\n- Plex: each library has Recommended, Browse, Collections, Playlists and Categories\n- Plex: sort and filter a library by what your server offers. Each library remembers your choice\n- Plex: My Lists shows your Watchlist and playlists, and says when a title is not on your server\n- Plex: add a title to your Watchlist, or remove it, from the title's page\n- Plex: the selected poster opens into a wide card with artwork and details\n- Pressing Home now pauses Plex and Twitch\n- Sidebar: your picture is no longer cut off, and the edge is cleaner"
 }
