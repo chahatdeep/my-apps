@@ -1,6 +1,6 @@
 {
-  "versionCode": 42,
-  "versionName": "6.1",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v6.1/MoreTubeTV.apk",
-  "notes": "- New look across YouTube, Plex and Twitch: solid panels, rounded cards and one white focus ring\n- A settings button at the top right of every screen. Press Up to reach it. Hold OK still works\n- See phones' cameras on the TV during Watch together, with Cameras on TV and Camera sound settings\n- Plex search, and hold OK in Plex and Twitch for Watch together\n- Find subtitles in the Plex player: search and download subtitles from your Plex server\n- Plex player: cleaner controls, subtitles move above them, menus keep focus and are easy to read\n- Back returns to where you were"
+  "versionCode": 43,
+  "versionName": "6.2",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v6.2/MoreTubeTV.apk",
+  "notes": "- Plex player: new settings menu (press Down) for quality, speed, chapters, audio, volume boost, picture size, repeat and playback info\n- Plex: pick between versions of the same movie, such as 4K and 1080p\n- Plex subtitles: fix the timing, and choose size, color, background and position\n- Plex: turn autoplay of the next episode on or off, and skip intros and credits on their own\n- Plex: a new video always starts at normal speed, and OK after the end plays it again\n- Twitch: choose the stream quality. Hold OK, then Stream quality\n- Twitch: chat no longer shows lines from the channel you just left\n- Plex and Twitch: OK now really tries again after a stream stops, and losing the sound to another app counts as a pause\n- A YouTube video sent from the phone now opens in front of Plex and Twitch\n- Sleep timer: End of this video still works after you change videos"
 }
