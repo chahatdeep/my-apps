@@ -17,7 +17,7 @@ Release builds of my apps, with the version files they check for updates.
 
 **Horizon** is a home screen for Android phones: clock and agenda, live tiles, folders, an app library and app search. Source: [chahatdeep/horizon-launcher](https://github.com/chahatdeep/horizon-launcher).
 
-<img src="horizon/screenshots/home.jpg" alt="Horizon home screen with weather, music controls and app folders" width="200"> <img src="horizon/screenshots/drawer.jpg" alt="Horizon app library with apps sorted into groups such as Social, Work, Shopping and Travel" width="200"> <img src="horizon/screenshots/customize.jpg" alt="Horizon Look sheet with the glass slider" width="200">
+<img src="horizon/screenshots/home.jpg" alt="Horizon home screen with weather, music controls and app folders" width="200"> <img src="horizon/screenshots/drawer.jpg" alt="Horizon app library with apps sorted into groups such as Social, Work, Shopping and Travel" width="200"> <img src="horizon/screenshots/customize.jpg" alt="Horizon Customize sheet with the glass slider" width="200">
 
 **Install page:** https://chahatdeep.github.io/my-apps
 
