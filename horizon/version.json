@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "2.8.1",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v2.8.1/Horizon-2.8.1.apk",
-  "notes": "- Fixed: with a sheet open on the stories page, such as Topics, a swipe moved the stories behind it\n- New: pull a sheet down to close it\n- New: Horizon is set in Inter, a font close to the iPhone's. Settings, Appearance, Font to go back"
+  "versionCode": 25,
+  "versionName": "2.8.2",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v2.8.2/Horizon-2.8.2.apk",
+  "notes": "- Fixed: after holding a story, a topic or an empty spot on Home, a small slip of the finger dragged the whole page sideways behind the menu\n- Fixed: a topic dragged to a new place could take the page along or land in the wrong place\n- Fixed: the Topics sheet jumped to its top after a change\n- New in 2.8.1: pull a sheet down to close it, and the Inter font"
 }
