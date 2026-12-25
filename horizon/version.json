@@ -1,6 +1,6 @@
 {
-  "versionCode": 27,
-  "versionName": "2.8.4",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v2.8.4/Horizon-2.8.4.apk",
-  "notes": "- Fixed: the small weather card cut off the city and the degree sign when the conditions were long\n- Fixed: a focus mode set to end at 7 AM now follows the local time when you travel, even if Home is not open"
+  "versionCode": 28,
+  "versionName": "2.8.5",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v2.8.5/Horizon-2.8.5.apk",
+  "notes": "- New: the weather in a second city, on its own card behind the weather. Pick it in Settings, Weather and clock, Second city\n- Search for any town by name or country: type India to see its large cities, or a town and its country"
 }
