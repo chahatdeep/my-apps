@@ -1,6 +1,6 @@
 {
-  "versionCode": 107,
-  "versionName": "13.4",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v13.4/MoreTube.apk",
-  "notes": "- Resize the small player with one finger: drag its inner corner\n- Every Plex library by name, with its recommendations, collections, playlists and categories\n- Sort and filter a Plex library, and move through a long one quickly\n- Your Plex Watchlist and playlists are under My Lists\n- Add a movie or show to your Watchlist from its page"
+  "versionCode": 108,
+  "versionName": "13.5",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v13.5/MoreTube.apk",
+  "notes": "- Twitch: channel pages with past broadcasts, highlights, uploads and top clips\n- Twitch: videos and clips play with a seek bar, chapters, speed, quality and chat replay\n- Twitch: videos go on where you stopped\n- Twitch: go back in a live stream or watch it from the start, if the channel records it\n- Twitch: the 100 most watched categories, with streams sorted and in the language you pick\n- Twitch: your recent searches"
 }
