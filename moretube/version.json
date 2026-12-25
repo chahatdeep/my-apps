@@ -1,6 +1,6 @@
 {
-  "versionCode": 106,
-  "versionName": "13.3",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v13.3/MoreTube.apk",
-  "notes": "- Shorts no longer start over a second in, and changing the quality keeps your place\n- No more black bands above and below a video on its page\n- The colored strip under the video is gone\n- The comment shown under a video is no longer cut off"
+  "versionCode": 107,
+  "versionName": "13.4",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v13.4/MoreTube.apk",
+  "notes": "- Resize the small player with one finger: drag its inner corner\n- Every Plex library by name, with its recommendations, collections, playlists and categories\n- Sort and filter a Plex library, and move through a long one quickly\n- Your Plex Watchlist and playlists are under My Lists\n- Add a movie or show to your Watchlist from its page"
 }
