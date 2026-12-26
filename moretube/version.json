@@ -1,6 +1,6 @@
 {
-  "versionCode": 110,
-  "versionName": "13.7",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v13.7/MoreTube.apk",
-  "notes": "- Fixed: a Short and a video could play at the same time\n- Play on a TV works even when MoreTube is closed on the TV: it opens there by itself (needs MoreTube TV 6.9)\n- Inviting your TV to watch together opens MoreTube there too\n- Invites are repeated for a minute, so they no longer get lost\n- Watch together: the sheet follows the room while it is open\n- Twitch streams you tap play on the connected TV\n- Stop on the TV remote works for Plex\n- Shorts: the Back to video button no longer covers the seek bar\n- New smoky glass look for the tab bar and floating bars, to match the TV\n- Fixed: tapping Shorts with a small Plex video open could leave you on Plex"
+  "versionCode": 111,
+  "versionName": "13.8",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v13.8/MoreTube.apk",
+  "notes": "- Hold a video: it lifts off the page and turns over into its menu. Slide to a row, or tap or scroll anywhere else to close it\n- Swipe a video on Home left or right: Watch later (swipe again to take it out) and Don't recommend channel. Pick other actions in settings\n- Watch later button at the top right of Home, and one in the row under a video. The list shows newest first\n- Hold the Back to video button for Watch later and more\n- Trending on your services: pick services and countries, including JioHotstar in India, or hide the row\n- Live chat on live videos: under the video, or beside it in full screen\n- Swiping comments and menus down follows your finger smoothly\n- Search in settings\n- Watch together works with Twitch too, live channels and recordings (needs MoreTube TV 7.1 on the TV)"
 }
