@@ -1,6 +1,6 @@
 {
-  "versionCode": 109,
-  "versionName": "13.6",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v13.6/MoreTube.apk",
-  "notes": "- Plex: titles that Plex could not identify open, play and download now (they showed as not on your server)"
+  "versionCode": 110,
+  "versionName": "13.7",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v13.7/MoreTube.apk",
+  "notes": "- Fixed: a Short and a video could play at the same time\n- Play on a TV works even when MoreTube is closed on the TV: it opens there by itself (needs MoreTube TV 6.9)\n- Inviting your TV to watch together opens MoreTube there too\n- Invites are repeated for a minute, so they no longer get lost\n- Watch together: the sheet follows the room while it is open\n- Twitch streams you tap play on the connected TV\n- Stop on the TV remote works for Plex\n- Shorts: the Back to video button no longer covers the seek bar\n- New smoky glass look for the tab bar and floating bars, to match the TV\n- Fixed: tapping Shorts with a small Plex video open could leave you on Plex"
 }
