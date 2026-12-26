@@ -1,6 +1,6 @@
 {
-  "versionCode": 47,
-  "versionName": "6.6",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v6.6/MoreTubeTV.apk",
-  "notes": "- Plex: moving along a row of posters is one smooth motion. The next poster opens as the last one closes, with no wait and no dark flash\n- Plex: holding the key down goes past posters quickly and opens the one you stop on"
+  "versionCode": 48,
+  "versionName": "6.7",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v6.7/MoreTubeTV.apk",
+  "notes": "- YouTube: the video you are on shows its full name at the top, with the channel, views, date, length and quality\n- MoreTube opens faster, and Home comes up finished\n- Calmer pages: lighter names under the videos, and the facts only for the one you are on\n- Plex: a title's page shows its own logo over a brighter picture\n- Plex: Back from a video returns to the title you were on, and Continue watching is up to date\n- Plex and Twitch: rows that already fit no longer scroll away\n- Continue watching: the picked title shows its full name and the time left"
 }
