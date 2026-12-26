@@ -1,6 +1,6 @@
 {
-  "versionCode": 49,
-  "versionName": "6.8",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v6.8/MoreTubeTV.apk",
-  "notes": "- Views and dates are back under every video\n- Plex: titles that Plex could not identify open and play now (they loaded forever)\n- Plex and Twitch search: results appear as you type\n- Plex: a title's page no longer scrolls away into empty space\n- YouTube search: the picked result has a clear white ring"
+  "versionCode": 50,
+  "versionName": "6.9",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v6.9/MoreTubeTV.apk",
+  "notes": "- Cast from your phone even when MoreTube is closed: it opens by itself, also from the screen saver (Settings, Casting; allow Display over other apps once)\n- Invites to watch together open MoreTube too\n- New smoky glass look for the sidebar\n- Fixed: the sidebar was sometimes empty after a fresh start\n- Stop from the phone closes Plex videos"
 }
