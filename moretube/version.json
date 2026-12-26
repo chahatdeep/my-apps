@@ -1,6 +1,6 @@
 {
-  "versionCode": 108,
-  "versionName": "13.5",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v13.5/MoreTube.apk",
-  "notes": "- Twitch: channel pages with past broadcasts, highlights, uploads and top clips\n- Twitch: videos and clips play with a seek bar, chapters, speed, quality and chat replay\n- Twitch: videos go on where you stopped\n- Twitch: go back in a live stream or watch it from the start, if the channel records it\n- Twitch: the 100 most watched categories, with streams sorted and in the language you pick\n- Twitch: your recent searches"
+  "versionCode": 109,
+  "versionName": "13.6",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v13.6/MoreTube.apk",
+  "notes": "- Plex: titles that Plex could not identify open, play and download now (they showed as not on your server)"
 }
