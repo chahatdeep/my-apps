@@ -1,6 +1,6 @@
 {
-  "versionCode": 48,
-  "versionName": "6.7",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v6.7/MoreTubeTV.apk",
-  "notes": "- YouTube: the video you are on shows its full name at the top, with the channel, views, date, length and quality\n- MoreTube opens faster, and Home comes up finished\n- Calmer pages: lighter names under the videos, and the facts only for the one you are on\n- Plex: a title's page shows its own logo over a brighter picture\n- Plex: Back from a video returns to the title you were on, and Continue watching is up to date\n- Plex and Twitch: rows that already fit no longer scroll away\n- Continue watching: the picked title shows its full name and the time left"
+  "versionCode": 49,
+  "versionName": "6.8",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v6.8/MoreTubeTV.apk",
+  "notes": "- Views and dates are back under every video\n- Plex: titles that Plex could not identify open and play now (they loaded forever)\n- Plex and Twitch search: results appear as you type\n- Plex: a title's page no longer scrolls away into empty space\n- YouTube search: the picked result has a clear white ring"
 }
