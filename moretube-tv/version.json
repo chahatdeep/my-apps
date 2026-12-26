@@ -1,6 +1,6 @@
 {
-  "versionCode": 50,
-  "versionName": "6.9",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v6.9/MoreTubeTV.apk",
-  "notes": "- Cast from your phone even when MoreTube is closed: it opens by itself, also from the screen saver (Settings, Casting; allow Display over other apps once)\n- Invites to watch together open MoreTube too\n- New smoky glass look for the sidebar\n- Fixed: the sidebar was sometimes empty after a fresh start\n- Stop from the phone closes Plex videos"
+  "versionCode": 51,
+  "versionName": "7.0",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-tv-v7.0/MoreTubeTV.apk",
+  "notes": "- New on Home: Trending on your services, with what is popular on Netflix, Prime Video, JioHotstar, Disney+, Apple TV, HBO Max, Hulu and more\n- Pick your services and countries, or hide the row: hold OK on it, or look in settings under Trending\n- See all opens a full page of lists, one for each service and country\n- Each title has a page with its story, rating and trailer, and buttons to open it in its app or in your Plex\n- Home starts on Continue watching\n- Fixed: two cards could look picked at the same time\n- Fixed: the top rows could stay over the videos further down"
 }
