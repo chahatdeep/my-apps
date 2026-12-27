@@ -1,6 +1,6 @@
 {
-  "versionCode": 28,
-  "versionName": "2.8.5",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v2.8.5/Horizon-2.8.5.apk",
-  "notes": "- New: the weather in a second city, on its own card behind the weather. Pick it in Settings, Weather and clock, Second city\n- Search for any town by name or country: type India to see its large cities, or a town and its country"
+  "versionCode": 29,
+  "versionName": "2.8.6",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v2.8.6/Horizon-2.8.6.apk",
+  "notes": "- Fixed: Style in the Customize sheet opened an empty page. It opens Appearance again\n- Settings never shows an empty page: if a page is missing, you get the list instead"
 }
