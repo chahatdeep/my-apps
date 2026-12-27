@@ -1,6 +1,6 @@
 {
-  "versionCode": 117,
-  "versionName": "14.4",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v14.4/MoreTube.apk",
-  "notes": "- Closing a held video's card no longer scrolls Home back up\n- You can scroll on right away after closing it"
+  "versionCode": 118,
+  "versionName": "14.5",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v14.5/MoreTube.apk",
+  "notes": "- Turning the phone: the video turns and grows into full screen, and back into its place\n- Swiping a video down: it follows your finger and shrinks into its corner while its page fades, in YouTube, Plex and Twitch\n- Pulling the page down: the video glides to the middle of the screen, and back\n- Search: a search you already made can be edited again, whatever words are in it\n- Search bar: more room for the text, evenly spaced buttons"
 }
