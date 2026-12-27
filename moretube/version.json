@@ -1,6 +1,6 @@
 {
-  "versionCode": 115,
-  "versionName": "14.2",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v14.2/MoreTube.apk",
-  "notes": "- Holding a video on Home: Continue watching, Trending and the tabs no longer cover the card\n- Opening a menu on Home no longer makes the feed jump\n- Back closes the card"
+  "versionCode": 116,
+  "versionName": "14.3",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v14.3/MoreTube.apk",
+  "notes": "- Tabs: the highlight goes straight to the tab you tap, no more detour when leaving Twitch or Plex\n- Leaving Twitch or Plex no longer flashes another page, and Home is where you left it\n- The held video card, menus and Home rows match the design you picked\n- Icons on the held card always show"
 }
