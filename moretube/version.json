@@ -1,6 +1,6 @@
 {
-  "versionCode": 118,
-  "versionName": "14.5",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v14.5/MoreTube.apk",
-  "notes": "- Turning the phone: the video turns and grows into full screen, and back into its place\n- Swiping a video down: it follows your finger and shrinks into its corner while its page fades, in YouTube, Plex and Twitch\n- Pulling the page down: the video glides to the middle of the screen, and back\n- Search: a search you already made can be edited again, whatever words are in it\n- Search bar: more room for the text, evenly spaced buttons"
+  "versionCode": 123,
+  "versionName": "15.0",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v15.0/MoreTube.apk",
+  "notes": "- Swiping down on the video shrinks it into its corner; pulling down the page under it opens full screen upright, like YouTube\n- The video follows your finger as you pull the page, and goes back if you let go early\n- The video keeps playing through those moves, and no longer flashes when you open the small window\n- Turning the phone: twice as fast, and one smooth turn back upright"
 }
