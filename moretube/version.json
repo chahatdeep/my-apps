@@ -1,6 +1,6 @@
 {
-  "versionCode": 112,
-  "versionName": "13.9",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v13.9/MoreTube.apk",
-  "notes": "- Shorts comments: swiping down follows your finger, also when the list was scrolled. One pull scrolls to the top and carries on into closing\n- No dark box left over the Short while the comments slide away\n- In Curious, swiping the comments no longer changes the Short\n- A shorter pull is enough to close comments and menus"
+  "versionCode": 113,
+  "versionName": "14.0",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v14.0/MoreTube.apk",
+  "notes": "- Five designs: Smoke (as before), Clear glass, Frosted glass, Material and Full black. In Settings, Appearance\n- Light, dark, black or automatic mode, for YouTube, Plex, Twitch and Prime\n- Pick a color: the design's own, one from your wallpaper, eight ready ones, or any color of your own\n- Settings are sorted into pages, with Sleep timer, Play on TV and Incognito at the top. The search looks through all of them\n- New switches: Reduce transparency and Reduce motion"
 }
