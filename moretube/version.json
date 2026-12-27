@@ -1,6 +1,6 @@
 {
-  "versionCode": 114,
-  "versionName": "14.1",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v14.1/MoreTube.apk",
-  "notes": "- Your own color: the color bar shows now, and each bar shows what it does\n- Settings: button names are centered, and Sleep timer, Incognito, Tabs, Privacy and Help have their own icons\n- Sheets go all the way to the bottom of the screen, with no black strip\n- Light mode: chat text and the TV pairing number are readable\n- Clear, Frosted and Full black: the Send arrow in chat shows"
+  "versionCode": 115,
+  "versionName": "14.2",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v14.2/MoreTube.apk",
+  "notes": "- Holding a video on Home: Continue watching, Trending and the tabs no longer cover the card\n- Opening a menu on Home no longer makes the feed jump\n- Back closes the card"
 }
