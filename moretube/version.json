@@ -1,6 +1,6 @@
 {
-  "versionCode": 113,
-  "versionName": "14.0",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v14.0/MoreTube.apk",
-  "notes": "- Five designs: Smoke (as before), Clear glass, Frosted glass, Material and Full black. In Settings, Appearance\n- Light, dark, black or automatic mode, for YouTube, Plex, Twitch and Prime\n- Pick a color: the design's own, one from your wallpaper, eight ready ones, or any color of your own\n- Settings are sorted into pages, with Sleep timer, Play on TV and Incognito at the top. The search looks through all of them\n- New switches: Reduce transparency and Reduce motion"
+  "versionCode": 114,
+  "versionName": "14.1",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v14.1/MoreTube.apk",
+  "notes": "- Your own color: the color bar shows now, and each bar shows what it does\n- Settings: button names are centered, and Sleep timer, Incognito, Tabs, Privacy and Help have their own icons\n- Sheets go all the way to the bottom of the screen, with no black strip\n- Light mode: chat text and the TV pairing number are readable\n- Clear, Frosted and Full black: the Send arrow in chat shows"
 }
