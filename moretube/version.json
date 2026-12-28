@@ -1,6 +1,6 @@
 {
-  "versionCode": 124,
-  "versionName": "15.1",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v15.1/MoreTube.apk",
-  "notes": "- Shorts car mode: each Short plays to its very end before the next one starts\n- With Bluetooth it waits a moment longer, so the car can finish the last words"
+  "versionCode": 125,
+  "versionName": "15.2",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v15.2/MoreTube.apk",
+  "notes": "- Shorts car mode: the last picture stays until the next Short, instead of the first one showing again"
 }
