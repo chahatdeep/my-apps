@@ -1,6 +1,6 @@
 {
-  "versionCode": 123,
-  "versionName": "15.0",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v15.0/MoreTube.apk",
-  "notes": "- Swiping down on the video shrinks it into its corner; pulling down the page under it opens full screen upright, like YouTube\n- The video follows your finger as you pull the page, and goes back if you let go early\n- The video keeps playing through those moves, and no longer flashes when you open the small window\n- Turning the phone: twice as fast, and one smooth turn back upright"
+  "versionCode": 124,
+  "versionName": "15.1",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v15.1/MoreTube.apk",
+  "notes": "- Shorts car mode: each Short plays to its very end before the next one starts\n- With Bluetooth it waits a moment longer, so the car can finish the last words"
 }
