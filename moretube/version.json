@@ -1,6 +1,6 @@
 {
-  "versionCode": 125,
-  "versionName": "15.2",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v15.2/MoreTube.apk",
-  "notes": "- Shorts car mode: the last picture stays until the next Short, instead of the first one showing again"
+  "versionCode": 126,
+  "versionName": "15.3",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v15.3/MoreTube.apk",
+  "notes": "- Resting a finger on a video before scrolling no longer opens its options: hold for half a second\n- Scrolling with the options open puts them away instead of picking one\n- A slanted scroll no longer counts as a sideways swipe"
 }
