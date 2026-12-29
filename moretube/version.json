@@ -1,6 +1,6 @@
 {
-  "versionCode": 126,
-  "versionName": "15.3",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v15.3/MoreTube.apk",
-  "notes": "- Resting a finger on a video before scrolling no longer opens its options: hold for half a second\n- Scrolling with the options open puts them away instead of picking one\n- A slanted scroll no longer counts as a sideways swipe"
+  "versionCode": 127,
+  "versionName": "15.4",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v15.4/MoreTube.apk",
+  "notes": "- New setting: Autoplay next video. Switch it off and a video stops at its end instead of starting the next one"
 }
