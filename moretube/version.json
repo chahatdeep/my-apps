@@ -1,6 +1,6 @@
 {
-  "versionCode": 127,
-  "versionName": "15.4",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v15.4/MoreTube.apk",
-  "notes": "- New setting: Autoplay next video. Switch it off and a video stops at its end instead of starting the next one"
+  "versionCode": 128,
+  "versionName": "15.5",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v15.5/MoreTube.apk",
+  "notes": "- Breaking news and other sideways rows: no more empty gap under the videos, pictures line up with their titles, and the row runs to the edges of the screen"
 }
