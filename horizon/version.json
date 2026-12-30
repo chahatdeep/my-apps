@@ -1,6 +1,6 @@
 {
-  "versionCode": 29,
-  "versionName": "2.8.6",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v2.8.6/Horizon-2.8.6.apk",
-  "notes": "- Fixed: Style in the Customize sheet opened an empty page. It opens Appearance again\n- Settings never shows an empty page: if a page is missing, you get the list instead"
+  "versionCode": 30,
+  "versionName": "2.8.7",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v2.8.7/Horizon-2.8.7.apk",
+  "notes": "- Samsung widgets (Health, Sleep and others) fill their card instead of drawing their smallest layout in the middle"
 }
