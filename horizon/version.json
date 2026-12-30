@@ -1,6 +1,6 @@
 {
-  "versionCode": 33,
-  "versionName": "2.8.10",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v2.8.10/Horizon-2.8.10.apk",
-  "notes": "- Fixes the weather card, which could lose its weather and fill with lines in 2.8.9"
+  "versionCode": 34,
+  "versionName": "2.9",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v2.9/Horizon-2.9.apk",
+  "notes": "- Digital time for the calendar and dial clocks: hold the clock, Clock design\n- Every clock design shows your weather; a switch in Weather and clock turns it off\n- Event titles keep more room, and small clock sizes fit better"
 }
