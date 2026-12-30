@@ -1,6 +1,6 @@
 {
-  "versionCode": 129,
-  "versionName": "15.6",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v15.6/MoreTube.apk",
-  "notes": "- YouTube downloads work again: they no longer get stuck when YouTube refuses one visit\n- When YouTube does refuse a download, MoreTube stops and says so"
+  "versionCode": 130,
+  "versionName": "15.7",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v15.7/MoreTube.apk",
+  "notes": "- New in settings, Home and feeds: Autoplay in feeds. Choose Always, Wi-Fi only or Off for the videos that play by themselves as you scroll"
 }
