@@ -1,6 +1,6 @@
 {
-  "versionCode": 32,
-  "versionName": "2.8.9",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v2.8.9/Horizon-2.8.9.apk",
-  "notes": "- New clock widget in three designs: light digits, calendar with a dial, or a full dial (hold it, Clock design)\n- The next event shows its title on up to three lines, in the color of its calendar\n- Other cities get a line each"
+  "versionCode": 33,
+  "versionName": "2.8.10",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v2.8.10/Horizon-2.8.10.apk",
+  "notes": "- Fixes the weather card, which could lose its weather and fill with lines in 2.8.9"
 }
