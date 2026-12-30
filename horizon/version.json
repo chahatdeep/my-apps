@@ -1,6 +1,6 @@
 {
-  "versionCode": 34,
-  "versionName": "2.9",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v2.9/Horizon-2.9.apk",
-  "notes": "- Digital time for the calendar and dial clocks: hold the clock, Clock design\n- Every clock design shows your weather; a switch in Weather and clock turns it off\n- Event titles keep more room, and small clock sizes fit better"
+  "versionCode": 35,
+  "versionName": "2.9.1",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v2.9.1/Horizon-2.9.1.apk",
+  "notes": "- Clock colors: choose the background, how see-through it is, the accent and the dial face\n- Hold the clock and tap Clock colors, or open Settings, Weather and clock"
 }
