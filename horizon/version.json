@@ -1,6 +1,6 @@
 {
-  "versionCode": 31,
-  "versionName": "2.8.8",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v2.8.8/Horizon-2.8.8.apk",
-  "notes": "- The second city now sits small on the weather card; tap it for its forecast\n- To keep two cards: Settings, Weather and clock, Show second city"
+  "versionCode": 32,
+  "versionName": "2.8.9",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/horizon-v2.8.9/Horizon-2.8.9.apk",
+  "notes": "- New clock widget in three designs: light digits, calendar with a dial, or a full dial (hold it, Clock design)\n- The next event shows its title on up to three lines, in the color of its calendar\n- Other cities get a line each"
 }
