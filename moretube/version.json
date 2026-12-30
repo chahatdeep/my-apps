@@ -1,6 +1,6 @@
 {
-  "versionCode": 130,
-  "versionName": "15.7",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v15.7/MoreTube.apk",
-  "notes": "- New in settings, Home and feeds: Autoplay in feeds. Choose Always, Wi-Fi only or Off for the videos that play by themselves as you scroll"
+  "versionCode": 131,
+  "versionName": "15.8",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v15.8/MoreTube.apk",
+  "notes": "- New Home screen widgets: Now playing, Continue watching, and Search and shortcuts, in your design and color\n- Add them from settings, Appearance, or by holding the Home screen and choosing Widgets"
 }
