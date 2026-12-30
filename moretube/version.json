@@ -1,6 +1,6 @@
 {
-  "versionCode": 128,
-  "versionName": "15.5",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v15.5/MoreTube.apk",
-  "notes": "- Breaking news and other sideways rows: no more empty gap under the videos, pictures line up with their titles, and the row runs to the edges of the screen"
+  "versionCode": 129,
+  "versionName": "15.6",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v15.6/MoreTube.apk",
+  "notes": "- YouTube downloads work again: they no longer get stuck when YouTube refuses one visit\n- When YouTube does refuse a download, MoreTube stops and says so"
 }
