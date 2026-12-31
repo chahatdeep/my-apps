@@ -1,6 +1,6 @@
 {
-  "versionCode": 132,
-  "versionName": "15.9",
-  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v15.9/MoreTube.apk",
-  "notes": "- Videos playing on Home: drag the bar under the picture to seek, without the video sliding away\n- The three dots menu: all rows in the same text size, and the tabs no longer lie over it\n- Holding a video for its menu can be turned off in settings, Home and feeds"
+  "versionCode": 133,
+  "versionName": "16.0",
+  "apk": "https://github.com/chahatdeep/my-apps/releases/download/moretube-v16.0/MoreTube.apk",
+  "notes": "- Transcript under a video: find any word that's said and tap the line to jump there\n- Pro mode in settings: hide videos by word or channel, honest titles instead of clickbait, and thumbnails that are real moments from the video\n- Back up your settings to a file and restore them on another phone (Help and updates)\n- Android Auto: Continue watching, Watch later, Subscriptions and Downloads in the car. Settings has the steps to allow it once\n- Cover art for Shorts and videos on the lock screen, in the notification, in the widgets and in the car, and never the last video's picture\n- The car screen fits wide displays like Mazda's (1920 x 720) and works with the car's knob\n- The unmute button is a small glass pill now, and only shows when the sound doesn't come on by itself"
 }
